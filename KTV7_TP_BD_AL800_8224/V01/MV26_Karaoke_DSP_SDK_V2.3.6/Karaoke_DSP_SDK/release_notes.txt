@@ -1,0 +1,460 @@
+--------------------------------------------------------------------------------------
+                                RELEASE NOTES
+
+Shanghai Mountain View Silicon Co. Ltd. Copyright 2014, All rights reserved.
+
+免责声明
+
+上海山景集成电路股份有限公司(简称"山景")保留更改本软件开发包（简称SDK）的
+权利并且不保证本SDK的完全正确性，相关内容以最新版本为准。用户使用本SDK引
+起的任何损失或法律诉讼与山景无关。
+
+山景保留对系统软件产品在可靠性、功能和设计方面的改进以及进一步说明的权利。
+山景不承担由本SDK系统软件产品或其芯片的运用和使用所引起的任何责任。山景的
+产品不是专门设计应用于外科植入、生命维持和任何山景产品的故障会对个体造成伤
+害甚至死亡的领域。如果将山景的产品应用于上述领域，即使这些是由山景在产品设
+计和制造上的疏忽引起的，用户也应赔偿所有费用、损失、合理的人身伤害或死亡所
+直接或间接产生的律师费用，并且用户保证山景及其雇员、子公司、分支机构和销售
+商与上述事宜无关。
+
+任何人不得以任何形式 (如：电子的、机械的、手书的、光学存储的或以其它语言表
+述的形式，等等) 复制、复印或存储本文件的全部或一部分内容，除非得到山景的书
+面同意。
+
+注意：在工程文件中，所有源文件的位置、文件名请不要轻易改动，任何疑问请及时
+联系山景的技术工程人员，谢谢！
+--------------------------------------------------------------------------------------
+*2023-12-18  【MV26_Karaoke_DSP_SDK_V2.3.6】
+1.增加CFG_CHIP_ID_AP8220A1型号选择；
+2.完善USB声卡连PC的兼容性（包括linux系统）；
+3.完善echo异常问题；
+注意：
+   1）上位机PC Tools请用MV_AP82xx_BP10xx_PC_Tools_UI_V2.2.19版本；
+   2）上位机MVAssistant请用MVAssistant_P20+P40+AP82_V1.3.9版本；
+   3）上位机调音工具请用ACPWorkbench_V2.37.7版本；
+   4）升级狗固件版本：V3.0.7；
+   5）机台烧录器固件版本：OJ30；
+   6）手工烧录器固件版本：OJ29；
+   7）机台烧录器板子硬件版本： MACHINE-BURNER-V1.1；
+   8）手工烧录器板子硬件版本：OTP-PR-NEW-V1.5；
+   9）升级狗板子硬件版本:FSH_Burner_Lite_V1.3;
+   10)加密狗固件版本:V3.0
+--------------------------------------------------------------------------------------
+*2023-08-17  【MV26_Karaoke_DSP_SDK_V2.3.5】
+1.修改USB录音时杂音问题；
+2.修改连USB播放，拔掉USB后有时无声问题；
+注意：
+   1）上位机PC Tools请用MV_AP82xx_BP10xx_PC_Tools_UI_V2.2.19版本；
+   2）上位机MVAssistant请用MVAssistant_P20+P40+AP82_V1.3.9版本；
+   3）上位机调音工具请用ACPWorkbench_V2.37.7版本；
+   4）升级狗固件版本：V3.0.7；
+   5）机台烧录器固件版本：OJ30；
+   6）手工烧录器固件版本：OJ29；
+   7）机台烧录器板子硬件版本： MACHINE-BURNER-V1.1；
+   8）手工烧录器板子硬件版本：OTP-PR-NEW-V1.5；
+   9）升级狗板子硬件版本:FSH_Burner_Lite_V1.3;
+   10)加密狗固件版本:V3.0
+--------------------------------------------------------------------------------------
+*2023-07-28  【MV26_Karaoke_DSP_SDK_V2.3.4】
+1.完善调音在线下载功能；
+2.USB声卡部分新增AUDIO_ONLY_AUDIO选项；
+3.USB声卡兼容性完善：增加厂商自定义数据处理；
+4.CFG_AUDIO_EFFECT_COMPANDER_EN音效调音完善；
+注意：
+   1）上位机PC Tools请用MV_AP82xx_BP10xx_PC_Tools_UI_V2.2.19版本；
+   2）上位机MVAssistant请用MVAssistant_P20+P40+AP82_V1.3.9版本；
+   3）上位机调音工具请用ACPWorkbench_V2.37.7版本；
+   4）升级狗固件版本：V3.0.7；
+   5）机台烧录器固件版本：OJ30；
+   6）手工烧录器固件版本：OJ29；
+   7）机台烧录器板子硬件版本： MACHINE-BURNER-V1.1；
+   8）手工烧录器板子硬件版本：OTP-PR-NEW-V1.5；
+   9）升级狗板子硬件版本:FSH_Burner_Lite_V1.3;
+   10)加密狗固件版本:V3.0
+--------------------------------------------------------------------------------------
+*2023-07-26  【MV26_Karaoke_DSP_SDK_V2.3.3】
+usb audio 24bit配置下杂音问题；
+注意：
+   1）上位机PC Tools请用MV_AP82xx_BP10xx_PC_Tools_UI_V2.2.19版本；
+   2）上位机MVAssistant请用MVAssistant_P20+P40+AP82_V1.3.9版本；
+   3）上位机调音工具请用ACPWorkbench_V2.37.7版本；
+   4）升级狗固件版本：V3.0.7；
+   5）机台烧录器固件版本：OJ30；
+   6）手工烧录器固件版本：OJ29；
+   7）机台烧录器板子硬件版本： MACHINE-BURNER-V1.1；
+   8）手工烧录器板子硬件版本：OTP-PR-NEW-V1.5；
+   9）升级狗板子硬件版本:FSH_Burner_Lite_V1.3;
+   10)加密狗固件版本:V3.0
+--------------------------------------------------------------------------------------
+*2023-07-17  【MV26_Karaoke_DSP_SDK_V2.3.2】
+完善编译err问题
+注意：
+   1）上位机PC Tools请用MV_AP82xx_PC_Tools_V2.2.16版本；
+   2）上位机MVAssistant请用MVAssistant_P20+P40+AP82_V1.3.9版本；
+   3）上位机调音工具请用ACPWorkbench_V2.37.7版本；
+   4）升级狗固件版本：V3.0.7；
+   5）机台烧录器固件版本：OJ30；
+   6）手工烧录器固件版本：OJ29；
+   7）机台烧录器板子硬件版本： MACHINE-BURNER-V1.1；
+   8）手工烧录器板子硬件版本：OTP-PR-NEW-V1.5；
+   9）升级狗板子硬件版本:FSH_Burner_Lite_V1.3;
+   10)加密狗固件版本:V3.0
+--------------------------------------------------------------------------------------
+*2023-06-29  【MV26_Karaoke_DSP_SDK_V2.3.1】
+1.完善V2.3.0版本USB声卡不识别问题；
+2.SRC转采样改用resampler_polyphase，优化资源消耗；
+注意：
+   1）上位机PC Tools请用MV_AP82xx_PC_Tools_V2.2.16版本；
+   2）上位机MVAssistant请用MVAssistant_P20+P40+AP82_V1.3.9版本；
+   3）上位机调音工具请用ACPWorkbench_V2.37.7版本；
+   4）升级狗固件版本：V3.0.7；
+   5）机台烧录器固件版本：OJ30；
+   6）手工烧录器固件版本：OJ29；
+   7）机台烧录器板子硬件版本： MACHINE-BURNER-V1.1；
+   8）手工烧录器板子硬件版本：OTP-PR-NEW-V1.5；
+   9）升级狗板子硬件版本:FSH_Burner_Lite_V1.3;
+   10)加密狗固件版本:V3.0
+--------------------------------------------------------------------------------------
+*2023-05-17  【MV26_Karaoke_DSP_SDK_V2.3.0】
+1. (重要)更新V2.22.1版本音效lib：
+         新增NS，COMPANDER，LOW_LEVEL_COMPRESSOR，DISTORTION，FLANGER，OVERDRIVE，VIRTUAL_SURROUND,HOWLING_SUPPRESSOR_FINE；
+2. 完善gain调节杂音问题；
+3. 完善I2s部分配置；
+4. 完善OTG微调部分（完善杂音现象);
+5. (重要)驱动更新到v1.0.10版本（兼容普冉/同芯内置flash型号）;
+6、(重要)更新download到 v1.8 版本（兼容普冉/同芯内置flash型号）;
+7、(重要)更新flashboot至V1.2.5（兼容普冉/同芯内置flash型号）;
+注意：
+   1）上位机PC Tools请用MV_AP82xx_PC_Tools_V2.2.16版本；
+   2）上位机MVAssistant请用MVAssistant_P20+P40+AP82_V1.3.9版本；
+   3）上位机调音工具请用ACPWorkbench_V2.37.7版本；
+--------------------------------------------------------------------------------------
+*2021-11-02  【MV26_Karaoke_DSP_SDK_V2.2.8_Beta2】
+完善iphone不识别otg问题；
+--------------------------------------------------------------------------------------
+*2021-7-29  【MV26_Karaoke_DSP_SDK_V2.2.8_Beta1】
+1.(重要)driver lib部分更新到v1.0.7版本（兼容1Mbytes内置flash型号）；
+2.(重要)o26_download更新到v1.7版本（兼容1Mbytes内置flash型号）；
+3.(重要)flash boot更新到V1.2版本：增加flash boot版本打印，完善pc tools升级兼容性问题;
+4.增加AP8232C2型号选择；
+5.音效lib更新到v1.36.3版本;
+6.增加auto wath音效及应用；
+7.完善howling和voicechanger同时开时声音异常问题；
+8.完善HDMI兼容性（cec lib更新到V1.0.3）;
+9.完善MIC PGA无效问题；
+10.完善usb audio部分微调处理（完善usb audio音频指标差问题);
+11.完善小米手机otg兼容性；
+12.增加DAC1做为VCOM输出的功能选项，见CFG_DAC_DIRECT_DRV_EP部分；
+注意：
+   1）上位机PC Tools请用MV_AP82xx_BP10xx_PC_Tools_V2.2.11版本；
+   2）上位机MVAssistant请用MVAssistant_AP82XX_BP10XX_V1.8.11版本；
+   3）上位机调音工具请用ACPWorkbench_V2.24.0版本；
+--------------------------------------------------------------------------------------
+*2020-11-13  【MV26_Karaoke_DSP_SDK_V2.2.7】
+1.(重要)更新V1.35.1版本音效lib：完善plate reverb,frequency shifter相关噪声问题；
+2.(重要)Mic Expander之前增加Mic Pre Eq，完善expander打开导致的声音卡顿问题；
+   注意：Mic Pre Eq主要是配合expander来使用，filter类型一定要选择highpass，不能作为普通eq来调音之用！！！！
+3.(重要)flash boot更新到V1.1.0版本(完善Pc Tools升级问题):
+   1）跳转之前添加清除Icache；
+   2)  UART打印接口完善，将全部可用于打印的IO在flash_boot.h里列出来，可给出更多的选择(波特率固定115200);
+   3）发起升级时，增加IO状态保持的函数调用；
+4.完善USB OTG手机兼容性注释说明（某些手机通话仍走手机端输出的问题）。
+注意：
+   1）上位机PC Tools请用V2.2.5版本；
+   2）上位机MVAssistant请用MVAssistant_AP82XX_BP10XX_V1.8.5版本；
+   3）上位机调音工具请用ACPWorkbench_V2.21.14版本；
+--------------------------------------------------------------------------------------
+*2020-09-24  【MV26_Karaoke_DSP_SDK_V2.2.6】
+1.完善双（单）麦降噪在线调音功能（导出并替换UsbMicNS.c文件）；
+2.双（单）麦降噪增加Mic上传gain调节（对应调音工具上Usb Rec Gain）；
+3.修改PID/VID初始化值，防止修改USB MODE后因PID/VID重复未更新的问题；
+注意：
+   1）上位机PC Tools请用V2.2.5版本；
+   2）上位机MVAssistant请用MVAssistant_AP82XX_BP10XX_V1.8.5版本；
+   3）上位机调音工具请用ACPWorkbench_V2.21.12版本；
+--------------------------------------------------------------------------------------
+*2020-09-09  【MV26_Karaoke_DSP_SDK_V2.2.5】
+增加双（单）麦降噪功能，见CFG_NOISE_REDUCTION_MODE_EN部分，说明如下：
+ 1.此功能主要针对通话类应用场景；
+ 2.此功能开启后，karaoke相关音效处理会取消；
+ 3.应用通路说明:1)上行音频:模拟麦克或数字硅麦输入；2.下行音频:USB audio；
+ 4.目前此版本支持44.1K/48K采样率，暂不支持AEC；
+ 5.相关调试参数(可连调音工具在线调试如下2个参数,暂不支持调音参数更新)：
+   1）降噪等级（CFG_NS_2MIC_NS_LEVEL）；
+   2）单麦/双麦降噪选择（CFG_NS_2MIC_MIC_NUM);
+注意：
+   1）上位机PC Tools请用MV_AP82xx_BP10xx_PC_Tools_V2.1版本；
+   2）上位机MVAssistant请用MVAssistant_V1.1.7版本；
+   3）上位机调音工具请用ACPWorkbench_V2.21.12版本；
+
+*2020-07-30  【MV26_Karaoke_DSP_SDK_V2.2.4】
+1.音效相关（更新V1.33.5版本音效lib）：优化EQ精度问题；
+2.增加立体声扩展音效应用接口，见CFG_AUDIO_EFFECT_STEREO_WIDEN_EN；
+3.完善小信号下失真度偏大问题；
+4.增加I2S0_IN的微调功能接口，见CFG_I2S0_SRA_EN；
+5.完善Rec Out Gain调节时USB录音声音异常问题（Rec Out Gain改为只对USB录音有效）；
+注意：
+   1）上位机PC Tools请用MV_AP82xx_BP10xx_PC_Tools_V2.1版本；
+   2）上位机MVAssistant请用MVAssistant_V1.1.7版本；
+   3）上位机调音工具请用ACPWorkbench_V2.21.6版本；
+--------------------------------------------------------------------------------------
+*2020-03-04  【MV26_Karaoke_DSP_SDK_V2.2.3】
+1.音效相关（更新V1.33.1版本音效lib）：
+  1）取消pcm delay 50ms的限制，大小调节取决于ram大小；
+  2）优化reverb plate,reverb pro相关噪声问题；
+  3）调音工具上增加echo/pcm delay/pingpang的max delay参数设置（delay调节范围限定在0~max delay的范围）；
+  4)  完善音效lib版本号在调音工具上显示的功能；
+2.完善pingpang无效问题；
+3.完善电音杂音问题；
+4.修改USB HID调音对PID/VID的限制；
+5.DefaultParamgsInit调用前移，完善因相关系统参数未初始化导致的异常问题；
+6.完善DMA直推GPIO方式实现PWM部分：占空比范围在0~100可调；
+注意：因调音参数有增加，对应调音工具版本请用ACPWorkbench_V2.21.0_for_AP82xxDU56xDU26xBPxx或之后的版本！！！！
+
+--------------------------------------------------------------------------------------
+*2020-01-22  【MV26_Karaoke_DSP_SDK_V2.2.2】
+音效相关（更新V1.32.0版本音效lib）：
+  1）优化reverb plate,reverb pro相关噪声问题；
+  2）升级echo模块至v1.7.0，使其能支持任意长度的delay时间（只要RAM大小允许）；
+  3) 增加PingPang音效；
+  4）完善echo delay调节杂音问题（见CFG_FUNC_ECHO_DENOISE部分）；
+  5）更新AutoTune音效，支持高/中/低档质量选择；
+
+说明：调音工具请用ACPWorkbench_V2.19.5版本；
+
+
+*2019-11-20  【MV26_Karaoke_DSP_SDK_V2.2.1】
+ 完善SPDIF_OUT+USB OTG部分功能；
+说明：1.只支持48K系统采样率；
+      2.必须用P系列芯片；
+
+*2019-7-23  【MV26_Karaoke_DSP_SDK_V2.2.0】
+1.(重要)更新flash_boot,否则芯片加密后无法实现MVA在线升级；
+2.更新driver部分代码（见Driver_history说明）；
+3.更新音效lib到v1.23.0版本：更新auto tune,eq,chorus部分；
+4.增加CFG_I2S0_I2S1_BINDING_CLK_EN，实现I2S0和I2S1的lrclk和bclk采样内部link，减少2个GPIO的复用；
+5.完善SPDIF部分：
+  1）增大Spdif_in_buff大小，完善杂音问题；
+  2）完善光纤插拔杂音问题；
+6.完善USB MIC上传单声道/立体声配置；
+7.完善BEEP功能；
+8.完善breakpoint部分有时不记忆问题；
+9.完善在线调音：
+  1）完善差分在线配置；
+  2）完善LINE通道切换后相关pga调节；
+10.完善deepsleep后电流偏大问题；
+11.增加数字MIC配置代码；
+12.完善提示音部分：
+  1）增加停止播放API接口；
+  2）增加无缝播放配置代码:见CFG_FLASH_PLAY_ONESONG_FLOW_EN部分；
+13.完善U盘升级处理；
+14.完善CFG_DYNAMIC_DMA_FIFO_EN打开后死机问题；
+15.对应调音工具版本：ACPWorkbench_V2.11.0_for_AP82xxDU56xDU26x;
+
+*2019-3-29  【MV26_Karaoke_DSP_SDK_V2.1.0】
+1.更新driver部分代码到v1.0.0 版本（见Driver_history说明）；
+2.更新音效lib版本到V1.20.0,其中新增音效:Chorus,VocalRemove，eq部分增加24bit pcm输入输出处理；
+3.增加AEC应用接口(只支持8K,16K采样率)；更新VocalCut部分(调节参数改为干湿比调节)；增加Phase（反相器）应用接口；
+4.增加DMA直推GPIO的方式模拟PWM应用接口，见CFG_DMA_GPIO_SIMULATE_PWM_EN部分；
+5.增加硬件PWM配置应用接口，见CFG_HW_PWM_EN部分；
+6.增加U盘升级MVA应用接口，见CFG_UPGRADE_UDISK_EN；
+7.增加及完善MUSIC通道切换处理，见CFG_MULTI_MUSIC_CHANNEL_SWITCH_EN部分；
+8.完善移频开时的MIC不讲话时的啾啾干扰声问题；
+9.完善掉电记忆处理（增加平均擦写法处理），见CFG_FUNC_BREAKPOINT_EN部分；
+10.完善USB相关问题：
+   1）完善拔掉USB线后产生的MIC延时（4MS)问题；
+   2）完善USB AUDIO下，MIC延时变大问题；
+   3）完善48K采样率下，USB AUDIO播放杂音问题；
+11.完善HDMI部分问题:
+   1)完善从HDMI模式转走后再转回到HDMI模式反应慢问题；
+   2)完善HDMI CEC唤醒问题；
+   3)完善TV兼容性；
+12.完善SPDIF音频的音效处理及插拔有时无声问题；
+13.完善IR长按反应慢的问题；
+14.完善提示音处理的MP3解码buffer地址分配：固定分配在RAM最后20K范围，方便与音效共存的处理；
+15.完善DMA FIFO动态分配处理；
+16.完善调音工具相关问题：
+   1）完善在线调mic3和mic4的增益，line in2的信号输出也变大的问题；
+   2）完善工具RAM显示有时超224K的问题；
+   3）完善调音工具上SPDIF信号检测问题；
+   4）完善通过CFG_MULTI_MUSIC_CHANNEL_SWITCH_EN切换通道后，调音界面通道显示问题；
+17.完善GetAudioEffectMaxValue（）获取值异常的问题；
+18.完善slave i2c部分代码；
+19.对应调音工具版本：ACPWorkbench_V2.10.1_for_AP82xxDU56xDU26x;
+
+*2019-1-29  【MV26_Karaoke_DSP_SDK_V2.0.0】
+1.更新driver部分代码到v1.0.0 版本（见Driver_history说明）；
+2.更新调音协议到固件与PC机通信协议V2.X.X；
+3.更新flash boot相关代码及PcTools升级工具；
+4.更新音效lib版本到V1.17.0,其中新增音效：VB Classic,Delay,Exciter,Reverb Pro(需要超频版型号IC），PitchShifter Pro(需要超频版型号IC）;
+5.增加专业版配置功能，见：CFG_OVER_FREQ_FOR_PRO_VER；
+  注：专业版配置功能只针对AP8264P2/AP8248P2/AP8224P2型号有效!!
+6.增加MIC差分输入功能选择,见：CFG_MICIN_DIFF_EN；
+7.增加采样率软件微调功能例程，见：CFG_I2S0_OUT_SOFT_MICRO_ADJUST_EN；
+8.增加EQ模式操作，见：CFG_EQ_MODE_SET_EN；
+9.增加DMA FIFO动态分配功能选择(见：CFG_DYNAMIC_DMA_FIFO_EN),完善DMA使能分配处理;
+10.增加deep sleep相关API接口函数；
+11.完善USB部分代码：
+   1）增加AUDIO_HID_REMOTE配置,实现USB HID控制上位机menu控制接口（上，下，左，右，确认....）,见部分；
+   2）增加AUDIO_GAME_HEADSET配置（电竞耳机类应用）；
+   3）完善otg_device_audio部分代码；
+12.完善掉电记忆功能；
+13.完善I2S_SLAVE部分功能：A8作为MCLK IN无效的问题；
+14.完善SPDIF_OUT配置代码；
+   注：SPDIF_OUT打开后，输入音源只能选择AUX_IN或I2S_IN;
+15.完善电量检测处理；
+16.完善闪避不灵敏的问题；
+17.完善HDMI部分驱动代码（同步MVs26_Audio_APP_v1.0.0）；
+18.对应调音工具版本：ACPWorkbench_V2.7.3_for_AP82xxDU56xDU26x;
+   注：此版本及之后版本SDK，不支持ACPWorkbench_V1.X.X老版本的工具!!!
+
+
+
+--------------------------------------------------------------------------------------
+*2018-10-15  【MV26_Karaoke_DSP_SDK_V1.0.8】
+1.更新driver部分代码到v0.1.5版本（对应MVs26_SDK_v0.2.1版本，见Driver_history说明）；
+2.完善I2S_IN,SPDIF_IN转采样处理流程；
+3.完善USB部分代码：
+  1）完善PC端控制MIC MUTE无效问题；
+  2）完善PC端调节MIC上传音量处理（同本地key调节上传音量分开处理）；
+  3）完善MIC上传单声道/立体声模式配置；
+  4）完善连安卓机后，视频播放卡顿问题；
+4.完善IR长按无效问题；
+5.增加music通道选择函数接口，方便做LINEIN,光纤，同轴，HDMI等通道切换：AudioMusic_ChannelSet（）；
+6.完善POWER KEY无作用问题；
+7.完善DAC_X输出无SPDIF信号问题；
+8.完善音效算法channel参数设置处理；
+9.完善SPDIF部分调音协议；
+10.完善LINEIN2通路选择时的应用兼容性；
+11.增加HDMI功能；
+12.修改flash boot.h中USER_DATA_ADDR和AUDIO_EFFECT_ADDR定义错的问题；
+13.更新调音参数；
+14.增加VoiceChangerPro算法接口；
+   1）此算法消耗MCPS较高，CFG_MAX_SAMPLES_PER_FRAME要改为256；
+   2）CFG_AUDIO_EFFECT_MIC_VOICE_CHANGER_EN和CFG_AUDIO_EFFECT_MIC_VOICE_CHANGER_PRO_EN要2选1；
+15.对应调音工具版本：ACPWorkbench_V1.2.3_for_AP82xxDU56x;
+
+
+--------------------------------------------------------------------------------------
+*2018-8-10  【MV26_Karaoke_DSP_SDK_V1.0.7】
+1.更新driver部分代码（对应MVs26_SDK_v0.0.51版本，见Driver_history说明）；
+2.完善I2S部分代码：
+  1）完善I2S_IN转采样处理部分；
+  2）完善I2S1_IN无声问题；
+  3）完善系统采样率配置为非44K时,I2S采样率不对问题；
+3.完善USB部分代码：
+  1）增加AUDIO_ONLY_MIC功能选项；
+  2）完善反向控制命令无效问题(例如NEXT,PREV,PLAY/PAUSE等)；
+  3）增加安卓类型手机判断接口；
+  4）完善512或256采样帧情况下的转采样无效问题；
+  5）完善USB下传及上传煲机杂音问题；
+  6) 增加USB下传的AUDIO是否要上传的处理；
+4.完善SPDIF_OUT无输出问题；
+5.完善提示音杂音问题（女声音效模式下）；
+6.增加I2C Slave部分代码，见CFG_SLAVE_I2C_EN；
+7.完善选择TIMER4_PWC_A24_A28_B1_B3这组IR无效问题；
+8.更新flash boot部分，完善不能升级问题；
+9.更新音效部分代码：
+  1）音效lib版本更新到V1.7.1（完善EQ相关MCPS变大问题）；
+  2）更新转采样算法版本到v1.0.2；
+  3）更新调音参数文件：增加reverb算法功能接口，增加I2S_IN,SPDIF_IN,USB_IN相关pregain调音接口，增加SPDIF相关调音参数；
+  4）完善调音协议部分:固件与PC机通信协议V1.11.0；
+  5）完善adc,dac,i2s部分的mclk单独选择处理；
+  6）完善USB模式调音无法在线下载参数的问题；
+  7）完善特效音上传gain无法调节和上传EQ，DRC打开杂音问题；
+10.对应调音工具版本：ACPWorkbench_V1.1.1_for_AP82xxDU56x;
+
+*2018-7-9  【MV26_Karaoke_DSP_SDK_V1.0.6】
+1.更新driver部分代码（见Driver_history说明）；
+2.完善I2S部分代码：
+  1）增加I2S_IN转采样处理，见CFG_I2S_RESAMPLE_EN部分；
+  2）完善I2S0,I2S1的Master,Slave模式下的配置代码；
+  3）完善在I2S_IN无信号时，不能影响其他音频通道声音处理；
+3.完善USB部分代码：
+  1）完善USB AUDIO/MIC转采样处理杂音问题；
+  2）增加USB 立体声上传选择，见CFG_USB_OUT_STEREO_EN部分；
+  3）完善USB DEV热插拔处理；
+  4）完善iphone测试的USB上传杂音问题：增加USB采样率微调机制（见CFG_SAMPLE_RATE_ADJUST），完善开始上传时的清buffer处理机制：
+4.增加MIC音效模式切换的淡入淡出处理（完善切换POP声），见CFG_AUDIO_EFFECT_SWITCH_FADEOUT_FADEIN_EN部分；
+5.完善固件与PC机通信协议(V1.9.1):完善采样率设置及MCLK设置接口；
+6.完善KEY部分代码：
+  1）完善IR KEY部分配置代码；
+  2）完善内部POWER KEY部分代码；
+  3）完善2路ADC KEY的2个KEY同时按下的串键问题；
+7.更新音效部分代码：
+  1）音效lib版本更新到V1.7.0；
+  2）增加专业变声算法(Voice Changer Pro)处理接口，见CFG_AUDIO_EFFECT_MIC_VOICE_CHANGER_PRO_EN部分；
+     注意：此算法消耗的MCPS较高，使用时要注意资源分配情况（连调音工具在线查看）；
+  3）增加3D,VB音效功能；
+8.完善flash掉电记忆和完善提示音处理部分代码，上电获取记忆内容或读取提示音内容改用SpiFlashRead的方式（否则芯片加密后获取记忆内容或出错）；
+9.系统初始化时，B6,B7强制配置为普通GPIO，防止工作状态下B6,B7口应用异常问题（flash boot升级功能开启时）；
+10.增加AP8232型号选择；
+11.完善CFG_SLAVE_UART_EN部分代码；
+12.更新上位机升级工具：AP82XX_PC_Tool_v0.5；
+13.对应调音工具版本：ACPWorkbench_V0.10.4_for_AP82xx;
+
+--------------------------------------------------------------------------------------
+*2018-5-31  【MV26_Karaoke_DSP_SDK_V1.0.5】
+1.取消B6,B7做SAR ADC选择配置；
+2.增加flash boot部分代码，实现PC升级固件功能(通过AP82XX_PC_Tool工具来实现);
+3.更新driver部分代码（见Driver_history说明）；
+4.完善USB部分代码，调整USB电流大小为100MA；
+5.完善AGC部分代码；
+6.gCtrlVars.init_one_digital初始化为1，完善硬件相关调音参数无效问题；
+7.增加I2S0，I2S1单独master,slave配置选择；
+8.更新Audio Effect lib版本：V1.5.1;
+9.对应调音工具版本：ACPWorkbench_V0.9.13_for_AP82xx;
+
+--------------------------------------------------------------------------------------
+*2018-5-23  【MV26_Karaoke_DSP_SDK_V1.0.4】
+1.更新driver部分代码，其中重点修改ECO0,ECO1版本芯片上电LDO1.2V死锁问题（见Driver_history说明）；
+2.完善多于8路ADC电位器应用时异常问题；
+3.完善编码开关部分代码，增加扫描方式检测处理编码开关；
+4.完善掉电记忆部分代码；
+5.完善ADC KEY操作，可基于开发板实现基本功能操作演示；
+6.完善USB部分代码，增加CFG_USB_RESAMPLE_EN来选择是否要转采样率处理；
+7.完善音效模式切换时的杂音问题；
+8.增加linein信号大小检测接口；
+9.完善communication部分代码，解决用户增加更多的音效应用时无效问题；
+10.增加UART0收发处理例程，见CFG_SLAVE_UART_EN部分；
+11.更新提示音生成工具：MergeAudio2BinNew；
+12.增加调音参数加/解密处理；
+13.对应调音工具版本：ACPWorkbench_V0.9.11_for_AP82xx;
+
+--------------------------------------------------------------------------------------
+*2018-5-14  【MV26_Karaoke_DSP_SDK_V1.0.3】
+1.更新driver部分代码(其中会兼容支持ECO2版本芯片)；
+2.更新effect_parameter中调音参数（默认选择MIC1+MIC2+LINEIN1）;
+3.完善USB 部分代码,支持HID方式连调音工具；
+4.完善提示音部分代码：支持文件名方式制作及播放提示音（见\Karaoke_DSP_SDK\tools\script部分工具及文档说明）；
+5.完善SPDIF部分代码；
+6.优化内存分配；
+7.增加Music模拟输入通道选择功能:void AudioMusic_ChannelSet(uint8_t MusicChannelSel)；
+8.同步完善固件与PC机通信协议版本：V1.6.0；
+9.增加AUX,MIC的功能选择；
+10.更新init-default.c中flash相关地址分配；
+11.对应调音工具版本：ACPWorkbench_V0.9.9_for_AP82xx;
+
+--------------------------------------------------------------------------------------
+*2018-4-20  【MV26_Karaoke_DSP_SDK_V1.0.2】
+更新内容：
+1.默认开启dc blocker；
+2.默认选择标准的ADKEY值处理（按键阻需要参照参考设计来做）；
+3.完善按键提示音和特效音分开处理：特效提示音可上传录音和闪避；
+4.完善提示音部分流程,增加提示音上传录音的pregain控制；
+5.更新调音部分驱动代码；
+6.取消otg部分上位机设置本地ADC,DAC控制接口；增加AUDIO_HID_KEY部分功能接口；
+7.增加usb audio和usb mic的采样率转换处理；
+8.整理AudioEffectModeSel部分代码；增加清除音频buffer处理，完善delay问题；
+9.完善闪避部分处理，增加特效音闪避；
+10.更新vocalcut版本(v1.5.0)；
+11.更新libDriver，完善flash的干扰声问题；
+12.更新flash下载驱动(o26_download_v1.2)；
+13.更新nds32-aice.cfg文件（替换路径：\Andestech\AndeSight300RDS\ice\interface）；
+14.对应调音工具版本：O26-ACPWorkbench_V0.9.7
+
+--------------------------------------------------------------------------------------
+*2018-4-04  【MV26_Karaoke_DSP_SDK_V1.0.1】
+更新内容：
+1.初始版本；
+2.对应调音工具版本：O26-ACPWorkbench_V0.9.3

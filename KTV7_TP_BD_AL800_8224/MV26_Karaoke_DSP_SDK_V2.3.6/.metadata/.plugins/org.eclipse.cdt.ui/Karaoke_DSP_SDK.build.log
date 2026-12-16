@@ -1,0 +1,150 @@
+16:38:21 **** Incremental Build of configuration Debug for project Karaoke_DSP_SDK ****
+make all 
+Building file: ../effect_parameter/HunXiang.c
+Invoking: Andes C Compiler
+nds32le-elf-gcc -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/user" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/key" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/audio/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/mv_utils/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver_api/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver_api/inc/otg" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/cec/inc" -Og -mcmodel=medium -g3 -Wall -mcpu=d1088-spu -c -fmessage-length=0 -std=gnu99 -ffunction-sections -fdata-sections -MMD -MP -MF"effect_parameter/HunXiang.d" -MT"effect_parameter/HunXiang.d effect_parameter/HunXiang.o" -o "effect_parameter/HunXiang.o" "../effect_parameter/HunXiang.c"
+Finished building: ../effect_parameter/HunXiang.c
+ 
+Building file: ../effect_parameter/HunXiang2.c
+Invoking: Andes C Compiler
+nds32le-elf-gcc -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/user" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/key" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/audio/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/mv_utils/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver_api/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver_api/inc/otg" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/cec/inc" -Og -mcmodel=medium -g3 -Wall -mcpu=d1088-spu -c -fmessage-length=0 -std=gnu99 -ffunction-sections -fdata-sections -MMD -MP -MF"effect_parameter/HunXiang2.d" -MT"effect_parameter/HunXiang2.d effect_parameter/HunXiang2.o" -o "effect_parameter/HunXiang2.o" "../effect_parameter/HunXiang2.c"
+Finished building: ../effect_parameter/HunXiang2.c
+ 
+Building file: ../effect_parameter/ShiNei.c
+Invoking: Andes C Compiler
+nds32le-elf-gcc -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/user" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/key" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/audio/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/mv_utils/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver_api/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver_api/inc/otg" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/cec/inc" -Og -mcmodel=medium -g3 -Wall -mcpu=d1088-spu -c -fmessage-length=0 -std=gnu99 -ffunction-sections -fdata-sections -MMD -MP -MF"effect_parameter/ShiNei.d" -MT"effect_parameter/ShiNei.d effect_parameter/ShiNei.o" -o "effect_parameter/ShiNei.o" "../effect_parameter/ShiNei.c"
+Finished building: ../effect_parameter/ShiNei.c
+ 
+Building file: ../effect_parameter/ShiWai.c
+Invoking: Andes C Compiler
+nds32le-elf-gcc -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/user" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/key" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/audio/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/mv_utils/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver_api/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver_api/inc/otg" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/cec/inc" -Og -mcmodel=medium -g3 -Wall -mcpu=d1088-spu -c -fmessage-length=0 -std=gnu99 -ffunction-sections -fdata-sections -MMD -MP -MF"effect_parameter/ShiWai.d" -MT"effect_parameter/ShiWai.d effect_parameter/ShiWai.o" -o "effect_parameter/ShiWai.o" "../effect_parameter/ShiWai.c"
+Finished building: ../effect_parameter/ShiWai.c
+ 
+Building file: ../main/communication.c
+Invoking: Andes C Compiler
+nds32le-elf-gcc -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/user" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/key" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/audio/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/mv_utils/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver_api/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver_api/inc/otg" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/cec/inc" -Og -mcmodel=medium -g3 -Wall -mcpu=d1088-spu -c -fmessage-length=0 -std=gnu99 -ffunction-sections -fdata-sections -MMD -MP -MF"main/communication.d" -MT"main/communication.d main/communication.o" -o "main/communication.o" "../main/communication.c"
+In file included from ../main/ctrlvars.h:27:0,
+                 from ../main/config.h:17,
+                 from ../main/communication.c:10:
+../main/sys_gpio.h:266:18: note: #pragma message: usb  debug effect!!
+         #pragma  message "usb  debug effect!!"
+                  ^
+../main/sys_gpio.h:297:15: note: #pragma message: USB MODE = AUDIO_HID!
+      #pragma  message "USB MODE = AUDIO_HID!"
+               ^
+../main/communication.c: In function 'Communication_Effect_0xfc':
+../main/communication.c:777:6: warning: type of 'buf' defaults to 'int'
+ void Communication_Effect_0xfc(buf, len)//user define tag
+      ^
+../main/communication.c:777:6: warning: type of 'len' defaults to 'int'
+../main/communication.c:779:15: warning: unused variable 'ret' [-Wunused-variable]
+  uint8_t slen,ret;
+               ^
+../main/communication.c:779:10: warning: unused variable 'slen' [-Wunused-variable]
+  uint8_t slen,ret;
+          ^
+../main/communication.c: In function 'MV_UserReadData':
+../main/communication.c:3378:2: warning: implicit declaration of function 'SpiFlashRead' [-Wimplicit-function-declaration]
+  SpiFlashRead(user_offset, pUserData, 128, 200);
+  ^
+../main/communication.c: In function 'Communication_Effect_Reverb':
+../main/communication.c:4312:10: warning: unused variable 'TmpData16' [-Wunused-variable]
+  int16_t TmpData16;
+          ^
+../main/communication.c: In function 'Communication_Effect_Process':
+../main/communication.c:9609:13: warning: unused variable 'k' [-Wunused-variable]
+  uint32_t i,k;
+             ^
+../main/communication.c: In function 'Communication_Effect_0xff':
+../main/communication.c:3727:5: warning: 'TmpData' may be used uninitialized in this function [-Wmaybe-uninitialized]
+   if(gCtrlVars.password != TmpData)
+     ^
+Finished building: ../main/communication.c
+ 
+Building file: ../user/slave_uart_ctrl.c
+Invoking: Andes C Compiler
+nds32le-elf-gcc -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/user" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/key" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/audio/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/mv_utils/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver_api/inc" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver_api/inc/otg" -I"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/cec/inc" -Og -mcmodel=medium -g3 -Wall -mcpu=d1088-spu -c -fmessage-length=0 -std=gnu99 -ffunction-sections -fdata-sections -MMD -MP -MF"user/slave_uart_ctrl.d" -MT"user/slave_uart_ctrl.d user/slave_uart_ctrl.o" -o "user/slave_uart_ctrl.o" "../user/slave_uart_ctrl.c"
+In file included from /cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main/ctrlvars.h:27:0,
+                 from /cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main/config.h:17,
+                 from ../user/slave_uart_ctrl.c:21:
+/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main/sys_gpio.h:266:18: note: #pragma message: usb  debug effect!!
+         #pragma  message "usb  debug effect!!"
+                  ^
+/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main/sys_gpio.h:297:15: note: #pragma message: USB MODE = AUDIO_HID!
+      #pragma  message "USB MODE = AUDIO_HID!"
+               ^
+../user/slave_uart_ctrl.c: In function 'AP80XX_SlaveSysModeProcess':
+../user/slave_uart_ctrl.c:76:10: warning: unused variable 'temp' [-Wunused-variable]
+  uint8_t temp = 0;
+          ^
+../user/slave_uart_ctrl.c: In function 'parse_new_protocol':
+../user/slave_uart_ctrl.c:588:2: warning: implicit declaration of function 'SendMessage' [-Wimplicit-function-declaration]
+  SendMessage(&Msg,NULL);
+  ^
+../user/slave_uart_ctrl.c:234:10: warning: unused variable 'i' [-Wunused-variable]
+  uint8_t i;
+          ^
+In file included from ../user/slave_uart_ctrl.c:36:0:
+../user/slave_uart_ctrl.c: In function 'parse0_4byte_cmd':
+../user/version.h:8:23: warning: pointer targets in passing argument 1 of 'UartSendHandle_Version' differ in signedness [-Wpointer-sign]
+ #define USER_BT_VER   "KTV7-B_TP_AL800_V03"
+                       ^
+../user/slave_uart_ctrl.c:602:40: note: in expansion of macro 'USER_BT_VER'
+                 UartSendHandle_Version(USER_BT_VER,sizeof(USER_BT_VER));
+                                        ^
+In file included from ../user/slave_uart_ctrl.c:33:0:
+../user/slave_uart_cmd.h:32:6: note: expected 'uint8_t *' but argument is of type 'char *'
+ void UartSendHandle_Version(uint8_t *buf, uint8_t len);
+      ^
+../user/slave_uart_ctrl.c: In function 'AP80XX_SlaveStateCtrl':
+../user/slave_uart_ctrl.c:623:10: warning: unused variable 'Data_Type3' [-Wunused-variable]
+  uint8_t Data_Type3;
+          ^
+../user/slave_uart_ctrl.c:622:10: warning: unused variable 'Data_Type2' [-Wunused-variable]
+  uint8_t Data_Type2;
+          ^
+../user/slave_uart_ctrl.c:621:10: warning: unused variable 'Data_Type' [-Wunused-variable]
+  uint8_t Data_Type;
+          ^
+../user/slave_uart_ctrl.c:620:10: warning: unused variable 'Data_Len' [-Wunused-variable]
+  uint8_t Data_Len;
+          ^
+../user/slave_uart_ctrl.c:619:10: warning: unused variable 'Uart_Type' [-Wunused-variable]
+  uint8_t Uart_Type;
+          ^
+../user/slave_uart_ctrl.c:618:11: warning: unused variable 'CmdCode' [-Wunused-variable]
+  uint16_t CmdCode;
+           ^
+../user/slave_uart_ctrl.c:617:13: warning: variable 'ErrorAck' set but not used [-Wunused-but-set-variable]
+     uint8_t ErrorAck[1];// = 0xFF;
+             ^
+Finished building: ../user/slave_uart_ctrl.c
+ 
+Building target: Karaoke_DSP_SDK.adx
+Invoking: Andes C Linker
+nds32le-elf-gcc -Og -nostartfiles -static -L"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/driver/driver" -L"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/audio" -L"/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD_AL800_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/middleware/cec" -mcmodel=medium -mext-dsp -T"../nds32-ae210p.ld" -Wl,--gc-sections -mvh -o "Karaoke_DSP_SDK.adx"  ./driver/driver_api/src/adc_interface.o ./driver/driver_api/src/backup_interface.o ./driver/driver_api/src/dac_interface.o ./driver/driver_api/src/fft_api.o ./driver/driver_api/src/hdmi_in_api.o ./driver/driver_api/src/i2c_host.o ./driver/driver_api/src/i2c_interface.o ./driver/driver_api/src/i2s_interface.o ./driver/driver_api/src/sadc_interface.o ./driver/driver_api/src/sd_card.o ./driver/driver_api/src/spdif_interface.o ./driver/driver_api/src/sw_uart.o ./driver/driver_api/src/uarts_interface.o ./driver/driver_api/src/usb_audio_interface.o  ./driver/driver_api/src/otg/device/otg_device_audio.o ./driver/driver_api/src/otg/device/otg_device_standard_request.o ./driver/driver_api/src/otg/device/otg_device_stor.o  ./driver/driver_api/src/otg/host/otg_host_standard_enum.o ./driver/driver_api/src/otg/host/otg_host_udisk.o  ./effect_parameter/DianYin.o ./effect_parameter/HanMai.o ./effect_parameter/HunXiang.o ./effect_parameter/HunXiang2.o ./effect_parameter/MoYin.o ./effect_parameter/NanBianNv.o ./effect_parameter/NvBianNan.o ./effect_parameter/ShiNei.o ./effect_parameter/ShiWai.o ./effect_parameter/UsbMicNS.o ./effect_parameter/WaWaYin.o ./effect_parameter/beep.o  ./key/adc_key.o ./key/adc_levels.o ./key/code_key.o ./key/gpio_key.o ./key/ir_key.o ./key/ir_nec_key.o ./key/key_app.o ./key/key_comm.o ./key/key_process.o ./key/soft_power.o  ./main/adc_sample.o ./main/audio_effect.o ./main/audio_effect_process.o ./main/breakpoint.o ./main/communication.o ./main/ctrlvars.o ./main/deepsleep.o ./main/flash_boot.o ./main/karaoke_dsp.o ./main/power_management.o ./main/sound_remind.o ./main/upgrade.o  ./middleware/audio/src/bits.o ./middleware/audio/src/mvstdio.o  ./middleware/mv_utils/src/mcu_circular_buf.o  ./startup/crt0.o ./startup/init-default.o ./startup/interrupt.o ./startup/retarget.o  ./timer/timer.o  ./user/led_display.o ./user/misc.o ./user/slave_iic.o ./user/slave_uart_cmd.o ./user/slave_uart_ctrl.o   -lDriver -lBeamforming -lBlueAEC -lresampler -lVocalCut -lAudioDecoderLibrary -lAudioEffectLibrary -lplate_reverb -ldsp -lsra -lm -lcec
+/cygdrive/D/ZY/csource/AudioDecoderLibrary/src/decoder_wma/wma_decoder_calc.c:807:31: warning: type of 'COS8192_Q15' does not match original declaration
+/cygdrive/D/ZY/csource/AudioDecoderLibrary/src/decoder_wma/wma_decode.c:142:15: note: previously declared here
+Finished building target: Karaoke_DSP_SDK.adx
+ 
+Invoking: NM (symbol listing)
+nds32le-elf-nm -n -l -C "Karaoke_DSP_SDK.adx" > output/symbol.txt
+Finished building: output/symbol.txt
+ 
+Invoking: Readelf (ELF info listing)
+nds32le-elf-readelf -a "Karaoke_DSP_SDK.adx" > output/readelf.txt
+Finished building: output/readelf.txt
+ 
+Invoking: Objcopy (object content copy)
+nds32le-elf-objcopy -S -O binary "Karaoke_DSP_SDK.adx" output/Karaoke_DSP_SDK.bin
+Finished building: output/Karaoke_DSP_SDK.bin
+ 
+Invoking: Size (section size listing)
+nds32le-elf-size  "Karaoke_DSP_SDK.adx" | tee output/.PHONY.size
+   text (code + rodata)	   data	    bss	    dec	    hex	filename
+ 787078 (387750 + 399328)	   1912	  41016	 830006	  caa36	Karaoke_DSP_SDK.adx
+Finished building: output/.PHONY.size
+ 
+
+16:38:31 Build Finished (took 9s.673ms)
+
