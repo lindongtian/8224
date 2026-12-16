@@ -1,0 +1,1890 @@
+00000000 a EILM_BEGIN
+00000000 a NDS_SAG_LMA_EILM
+00000000 W _ITB_BASE_
+00000000 W _RELAX_END_	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_ctrl.c:75
+00000000 R flash_data	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:4426
+00010000 T _start	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:37
+00010000 t exception_vector	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:37
+000100a4 t exception_vector_end	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:377
+000100a4 T stub	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:376
+00010104 t flash_udelay
+00010120 t flash_delayms
+0001013a t Fshc_Fun_Reset
+00010150 t Flash_Memset
+00010160 t SpiFlashSysClockFreqGet
+00010194 t FshcInit
+000101ae t FshcFlashBusyStatusSet
+000101c8 t FshcSendCmd2
+0001021a t FshcSendCmd1
+00010272 t FshcSendCmd
+000102c4 t FshcSpiIOModeCfg
+000104cc t SpiFlashResetCRM
+00010516 t SpiFlashAdjustDriverStrength
+0001060c t SpiFlashHpmModeSet
+000106e8 t SpiFlashReadId
+00010804 t SpiFlashReadStatus
+000108e0 t SpiFlashIsBusy
+0001091c t SpiFlashWriteStatus
+00010ba0 t SpiFlashIOModeCfg
+00010c44 t SpiFlashDeepPowerDown
+00010c7e t SpiFlashReleaseFromDeepPowerDown
+00010ca8 t Flash_GIE_ENABLE
+00010cb8 t Flash_GIE_DISABLE
+00010cfc T FshcClkSwitch
+00010d80 T SpiFlashClkSwitch
+00010e1a T SpiFlashReadStatusEx
+00010ef6 T ByteRecombineToDword
+00010f14 t SpiFlashWriteLock
+00011384 t SpiFlashWriteUnLock
+000115d4 T SpiFlashRead
+000117e8 T SpiFlashWrite
+00011b2e T SpiFlashErase
+00011c0a T SpiFlashEraseResume
+00011c78 T FlashErase
+00011d62 T SpiFlashInit
+00011e2e T SpiFlashInfoGet
+00011e34 T SpiFlashIOCtrl
+00011f08 r SpiFlash
+00012220 t ISR_TABLE	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:52
+000122a0 t OS_Trap_TLB_Fill	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:95
+000122b0 t OS_Trap_PTE_Not_Present	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:104
+000122c0 t OS_Trap_TLB_Misc	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:112
+000122d0 t OS_Trap_TLB_VLPT_Miss	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:121
+000122e0 t OS_Trap_Machine_Error	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:129
+000122f0 t OS_Trap_Debug_Related	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:137
+00012300 t OS_Trap_General_Exception	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:145
+00012310 t OS_Trap_Syscall	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:153
+00012320 t OS_Trap_Int_Comm	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:160
+0001240a t OS_Trap_Interrupt_HW0	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:170
+00012414 t OS_Trap_Interrupt_HW1	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:175
+0001241e t OS_Trap_Interrupt_HW2	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:180
+00012428 t OS_Trap_Interrupt_HW3	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:185
+00012432 t OS_Trap_Interrupt_HW4	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:190
+0001243c t OS_Trap_Interrupt_HW5	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:201
+00012462 t OS_Trap_Interrupt_HW6	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:206
+0001246c t OS_Trap_Interrupt_HW7	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:211
+00012476 t OS_Trap_Interrupt_HW8	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:216
+00012480 t OS_Trap_Interrupt_HW9	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:221
+0001248a t OS_Trap_Interrupt_HW10	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:226
+00012494 t OS_Trap_Interrupt_HW11	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:231
+0001249e t OS_Trap_Interrupt_HW12	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:236
+000124a8 t OS_Trap_Interrupt_HW13	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:241
+000124b2 t OS_Trap_Interrupt_HW14	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:246
+000124bc t OS_Trap_Interrupt_HW15	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:251
+000124c6 t OS_Trap_Interrupt_HW16	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:256
+000124d0 t OS_Trap_Interrupt_HW17	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:261
+000124da t OS_Trap_Interrupt_HW18	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:266
+000124e4 t OS_Trap_Interrupt_HW19	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:271
+000124ee t OS_Trap_Interrupt_HW20	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:276
+000124f8 t OS_Trap_Interrupt_HW21	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:281
+00012502 t OS_Trap_Interrupt_HW22	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:286
+0001250c t OS_Trap_Interrupt_HW23	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:291
+00012516 t OS_Trap_Interrupt_HW24	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:296
+00012520 t OS_Trap_Interrupt_HW25	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:301
+0001252a t OS_Trap_Interrupt_HW26	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:306
+00012534 t OS_Trap_Interrupt_HW27	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:311
+0001253e t OS_Trap_Interrupt_HW28	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:316
+00012548 t OS_Trap_Interrupt_HW29	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:321
+00012552 t OS_Trap_Interrupt_HW30	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:326
+0001255c t OS_Trap_Interrupt_HW31	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:331
+00012568 T Clock_DeepSleepSysClkSelect
+000125a8 T Power_GotoDeepsleep
+00012794 T Clock_SysClkDivGet
+000127b0 T Clock_PllFreqGet
+000127b6 T Clock_SysClockFreqGet
+000127f6 T Clock_SysClkDivSet
+00012860 T Clock_CoreClockFreqGet
+0001289e T GPIO_RegOneBitSet
+000128ae T GPIO_RegOneBitClear
+000128c0 T GPIO_RegBitsSet
+000128d0 T GPIO_RegBitsClear
+000128e4 T __udelay
+00012922 T DelayMs
+00012964 T Timer_InterruptFlagClear
+00012a18 T Timer2Interrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../timer/timer.c:63
+00012a42 T UART1_Interrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_cmd.c:199
+00012ae4 T DMA0_Interrupt
+00012b64 T DMA1_Interrupt
+00012bfe T DMA2_Interrupt
+00012c98 T DMA3_Interrupt
+00012d32 T DMA4_Interrupt
+00012dcc T DMA5_Interrupt
+00012e66 T DMA6_Interrupt
+00012f00 T DMA7_Interrupt
+00012f9a T DMA8_Interrupt
+00013034 T GetSysTick1MsCnt
+0001303a T PastTimeGet
+0001304e T TimeOutSet
+0001306e T IsTimeOut
+000131ac T AudioADC_DigitalInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/adc_interface.c:28
+000132e0 T AudioADC_DataLenGet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/adc_interface.c:113
+0001330c T AudioADC_DataGet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/adc_interface.c:131
+0001336e T AudioADC_DataGetX	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/adc_interface.c:215
+000133e4 T AudioDAC_Init	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/dac_interface.c:9
+000135e6 T AudioDAC_DataSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/dac_interface.c:264
+00013614 T rfft_api	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/fft_api.c:244
+000136e2 T rifft_api	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/fft_api.c:270
+00013758 T UART0_InitWpr	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/uarts_interface.c:31
+0001376a T UART1_InitWpr	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/uarts_interface.c:36
+0001377c T UART0_SendWpr	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/uarts_interface.c:61
+0001378e T UART1_SendWpr	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/uarts_interface.c:74
+000137a0 T UART0_SendByteWpr	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/uarts_interface.c:90
+000137b2 T UART1_SendByteWpr	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/uarts_interface.c:103
+000137c4 T UART0_IOCtlWpr	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/uarts_interface.c:142
+000137d6 T UART1_IOCtlWpr	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/uarts_interface.c:147
+000137e8 T AudioUSB_ModeSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:88
+00013812 T AudioUSB_GetInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:97
+00013848 T AudioUSB_PutInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:115
+0001386c T AudioUSB_GetDataLen	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:142
+000138a8 T UsbAudioResample	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:377
+000138fe T UsbMicResample	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:412
+00013970 T AudioUSB_DataSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:211
+000139ca T OTG_DAC_Init	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:503
+00013a00 T OTG_ADC_Init	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:518
+00013a2e T AudioUSB_DataSetX	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:532
+00013a70 T UsbOutSampleRateAdjust	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:576
+00013b60 T HandleOnDeviceAudioSendIsoPacket	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:331
+00013bf4 T UsbInSampleRateAdjust	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:651
+00013cec T AudioUSB_GetDataX	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:726
+00013d4e T AudioUSB_GetFifoLen	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:774
+00013d68 T AudioUSB_GetFifoData	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:783
+00013d8a T AudioUSB_GetFifoSpaceLen	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:792
+00013da4 T AudioUSB_SetFifoData	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:801
+00013dc4 T HandleOnDeviceAudioRcvIsoPacket	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:254
+00013e94 T UsbAudioSRC	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:811
+00013ef4 T SpeakerSampleRateGet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:124
+00013efa T SpeakerMuteGet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:138
+00013f00 T SpeakerMuteSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:143
+00013f06 T SpeakerLeftVolumeGet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:149
+00013f1c T SpeakerRightVolumeGet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:159
+00013f32 T SpeakerLeftVolumeSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:170
+00013f58 T SpeakerRigthVolumeSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:182
+00013f5c T MicSampleRateGet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:191
+00013f62 T MicMuteGet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:205
+00013f68 T MicMuteSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:210
+00013f6e T MicLeftVolumeGet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:216
+00013f7e T MicRightVolumeGet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:225
+00013f94 T MicLeftVolumeSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:235
+00013fba T MicRigthVolumeSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:242
+00013fbe T SpeakerSampleRateSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:129
+00013fd4 T MicSampleRateSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:196
+00013fea T OTG_DeviceAudioSendPcCmd	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:101
+00014020 T PCAudioPP	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:78
+00014036 T PCAudioNext	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:82
+0001404a T PCAudioPrev	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:86
+0001405e T PCAudioVolUp	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:91
+00014072 T PCAudioVolDn	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:96
+00014086 T OnDeviceAudioRcvIsoPacket	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:111
+00014098 T OnDeviceAudioSendIsoPacket	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:117
+000140aa T MicToSpeakerLeftVolumeGet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:251
+000140d6 T MicToSpeakerRightVolumeGet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:261
+000140ec T MicToSpeakerLeftVolumeSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:271
+00014112 T OTG_DeviceAudioInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:287
+00014182 T OTG_DeviceAudioRequest	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:311
+000144b0 T OTG_DeviceModeSel	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:62
+000144f2 T OTG_DeviceSendResp	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:82
+00014510 T OTG_DeviceGetDescriptor	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:93
+0001469c T OTG_DeviceStandardRequest	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:210
+00014808 T OTG_DeviceManufacturerRequest	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:403
+0001481c T OTG_DeviceOtherRequest	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:411
+00014830 T hid_recive_data	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:501
+0001485a T hid_send_data	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:518
+00014876 T hid_remote_send_data	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:550
+00014878 T GetInputReport_for_hid_ctl_interface	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:584
+000148ce T OTG_DeviceClassRequest	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:320
+000149c8 T OTG_DeviceAddressSetEp	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:614
+000149e8 T OTG_DeviceAddressValid	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:622
+00014a34 T OTG_DeviceRequestProcess	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:423
+00014b04 T ADCLevelsKeyInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/adc_levels.c:54
+00014b5e T CompareJitter	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/adc_levels.c:86
+00014b7a T ADCLevelsScan	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/adc_levels.c:117
+00014c24 T AdcLevelKeyProcess	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/adc_levels.c:179
+00014c78 T MicRemove	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:64
+00014c7a T MicIn	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:74
+00014c7c T EarPhoneRemove	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:84
+00014c7e T EarPhoneIn	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:94
+00014c80 T BatteryLow	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:104
+00014c82 T DeepSleep	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:183
+00014c84 T AudioMusicChannelSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:285
+00014c86 T BassToneSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:424
+00014c92 T TrebToneSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:438
+00014c9e T MusicDrcSwitch	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:452
+00014cb0 T RecDrcSwitch	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:465
+00014cc2 T Echowitch	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:476
+00014cd4 T ReverbSwitch	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:489
+00014ce6 T MicGainSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:502
+00014cf2 T MicGainInc	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:515
+00014d14 T MicGainDec	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:532
+00014d2a T AudioMicVolSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:548
+00014d40 T AudioMicVolSet_level	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:560
+00014d58 T AudioRecVolSet_level	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:573
+00014d70 T MusicGainInc	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:593
+00014d9a T MusicGainDec	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:609
+00014dc2 T ReverbRoomSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1012
+00014dce T ShunningMode	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1058
+00014de6 T AudioEffectVocalCut	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1076
+00014e10 T EffectSound_13	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1274
+00014e18 T EffectSound_14	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1288
+00014e20 T EchoDelay	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1510
+00014e28 T RecGainSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1522
+00014e30 T AuxGainSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1534
+00014e38 T Mic_Link	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1705
+00014e4c T Mic_DeLink	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1715
+00014e60 T PowerOff	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:118
+00014ea0 T AudioEffectMode	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:215
+00014f20 T LoadEffectCfg	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1042
+00014f34 T CrySound	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1303
+00014f60 T MagicSound	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1438
+00014f8c T BurstSound	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1459
+00014fb8 T VoiceChangeSound	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1480
+00014ffc T EqSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:306
+00015028 T BassGainInc	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:328
+00015048 T BassGainDec	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:345
+00015066 T BassGainSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:360
+00015078 T TrebGainInc	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:373
+00015098 T TrebGainDec	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:389
+000150b6 T TrebGainSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:403
+000150c8 T MidGainSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:410
+000150da T AudioMute	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:625
+0001512a T ReverbGainInc	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:655
+00015242 T ReverbGainDec	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:763
+00015358 T ReverbStepSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:871
+00015462 T MicEchoStep	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:977
+000154ba T EFFECT_MODE_APPLE	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1678
+000154e4 T EQ_MODE_APPLE	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1694
+00015506 T ReverbConfig	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1025
+00015530 T EffectSound_1	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1111
+0001554c T EffectSound_2	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1126
+00015568 T EffectSound_3	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1140
+00015584 T EffectSound_4	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1154
+000155a0 T EffectSound_5	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1167
+000155bc T EffectSound_6	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1180
+000155d8 T EffectSound_7	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1194
+000155f4 T EffectSound_8	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1207
+00015610 T EffectSound_9	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1220
+0001562c T EffectSound_10	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1233
+00015648 T EffectSound_11	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1246
+00015664 T EffectSound_12	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1260
+00015680 T AutoTuneSound	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1325
+00015788 T PcVolAdd	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1546
+0001579a T PcVolSub	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1558
+000157ac T PcNextSong	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1571
+000157be T PcPrevSong	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1583
+000157d0 T PcPP	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1595
+000157e2 T HidIrMenuPick	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1607
+000157f6 T HidIrMenuUp	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1619
+0001580a T HidIrMenuDown	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1631
+0001581e T HidIrMenuLeft	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1643
+00015832 T HidIrMenuRight	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1655
+00015846 T KeyAppProcess	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1897
+00015876 T GetMessage	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_comm.c:47
+0001590c T SendMessage	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_comm.c:99
+00015962 T FlushMessage	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_comm.c:136
+000159aa T KeyInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_process.c:387
+000159dc T KeyProcess	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_process.c:425
+00015a08 T GetAdcVal	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/adc_sample.c:126
+00015b10 T du_efft_fadein_sw	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:42
+00015b7e T du_efft_fadeout_sw	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:67
+00015bf0 T LoadAudioParamas	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:115
+00015c16 T AudioEffectsAllDisable	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:236
+00015cfc T AudioEffectsDeInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:346
+00015dee T AudioEffectBlueNSInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:685
+00015f1a T AudioEffectPcmDelayInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:1815
+00015fe6 T AudioEffectExciterInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:1876
+00016054 T AudioEffectExpanderInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2036
+000160d4 T AudioEffectExpanderConfig	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2084
+000160f8 T AudioEffectFreqShifterInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2103
+00016152 T AudioEffectHowlingSuppressorInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2140
+000161ac T AudioEffectSilenceDectorInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2211
+00016214 T AudioEffectPitchShifterInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2252
+00016292 T AudioEffectPitchShifterProInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2295
+0001631e T AudioEffectPitchShifterConfig	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2342
+0001633e T AudioEffectPitchShifterProConfig	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2362
+00016362 T AudioEffectAutoTuneInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2382
+000163e0 T AudioEffectVoiceChangerInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2424
+0001645c T AudioEffectVoiceChangerProInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2467
+000164d8 T AudioEffectEchoInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2510
+0001659c T AudioEffectReverbInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2560
+0001661c T AudioEffectReverbConfig	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2602
+00016644 T AudioEffectPlateReverbInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2621
+000166ca T AudioEffectPlateReverbConfig	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2657
+000166f4 T AudioEffectReverbProInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2676
+00016818 T AudioEffectReverProbConfig	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2759
+00016884 T AudioEffectVocalCutInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2778
+000168ea T AudioEffectVocalRemoveInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2819
+00016956 T AudioEffectAutoWahInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2864
+000169b6 T AudioEffectChorusInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2901
+00016a1e T AudioEffectPingPongInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2941
+00016abc T AudioEffectThreeDInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:2991
+00016b26 T AudioEffectVBInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3032
+00016b94 T AudioEffectVBClassicInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3116
+00016c02 T AudioEffectStereoWidenerInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3158
+00016c60 T AudioEffectDRCInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3195
+00016d04 T AudioEffectEQInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3241
+00016d9e T AudioEffectsInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:473
+00016fc0 T AudioEffectModeSel	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:173
+00017008 T AudioEffectEQPregainConfig	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3291
+0001702a T AudioEffectEQFilterConfig	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3310
+00017050 T AudioEffectPcmDelayApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3329
+00017070 T AudioEffectExciterApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3375
+00017092 T AudioEffectExpanderApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3397
+000170b0 T AudioEffectFreqShifterApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3411
+0001719c T AudioEffectHowlingSuppressorApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3482
+000171b6 T AudioEffectSilenceDectorApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3513
+000171d2 T AudioEffectPhaseApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3527
+00017206 T AudioEffectPregainApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3555
+0001727e T AudioEffectPitchShifterApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3593
+000172be T AudioEffectPitchShifterProApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3618
+000172d8 T AudioEffectAutoTuneApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3633
+00017302 T AudioEffectVoiceChangerApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3647
+0001731c T AudioEffectVoiceChangerProApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3661
+00017336 T AudioEffectEchoApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3675
+00017454 T AudioEffectReverbApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3731
+0001746e T AudioEffectPlateReverbApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3745
+00017488 T AudioEffectReverbProApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3759
+000174a2 T AudioEffectVocalCutApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3773
+000174c6 T AudioEffectVocalRemoveApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3789
+000174e4 T AudioEffectChorusApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3805
+00017510 T AudioEffectPinPongApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3819
+0001753a T AudioEffectThreeDApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3923
+0001755e T AudioEffectVBApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3947
+00017584 T AudioEffectVBClassicApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:3988
+000175a8 T AudioEffectStereoWidenerApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:4012
+000175c2 T AudioEffectAutoWahApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:4038
+000175ea T AudioEffectDRCApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:4054
+0001760e T AudioEffectEQApply	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:4082
+0001766e T BassTrebAjust	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:4136
+000176ca T mv_ram_free	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:4211
+000178c0 T AudioEffectProcessDemo	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect_process.c:67
+000184c4 T Communication_Effect_Init	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:319
+000187e6 T Communication_Effect_Send	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:607
+00018802 T GetAudioLibVer	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:621
+0001883a T Communication_Effect_0x00	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:642
+0001888c T Comm_Effect_0x01	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:660
+00018980 T Communication_Effect_0x01	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:702
+00018a62 T Communication_Effect_0x02	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:752
+00018aec T Communication_Effect_0xfc	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:777
+00018b4c T Comm_PGA0_0x03	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:803
+00019064 T Communication_Effect_0x03	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:1049
+00019204 T Comm_ADC0_0x04	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:1168
+000194dc T Communication_Effect_0x04	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:1323
+000195f4 T Comm_AGC0_0x05	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:1389
+0001992c T Communication_Effect_0x05	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:1501
+00019a90 T Comm_PGA1_0x06	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:1563
+0001a040 T Communication_Effect_0x06	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:1840
+0001a1fc T Comm_ADC1_0x07	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:1963
+0001a4c4 T Communication_Effect_0x07	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:2107
+0001a5dc T Comm_AGC1_0x08	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:2169
+0001a914 T Communication_Effect_0x08	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:2282
+0001aa78 T Comm_DAC0_0x09	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:2341
+0001ada8 T Communication_Effect_0x09	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:2491
+0001aef8 T Comm_DAC1_0x0A	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:2564
+0001b1ac T Communication_Effect_0x0A	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:2711
+0001b2f4 T Comm_I2S0_0x0B	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:2783
+0001b484 T Communication_Effect_0x0B	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:2962
+0001b5b0 T Comm_I2S1_0x0C	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3024
+0001b740 T Communication_Effect_0x0C	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3202
+0001b86c T Comm_SPDIF_0x0D	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3263
+0001b8e4 T Communication_Effect_0x0D	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3305
+0001b9b6 T MV_UserReadData	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3360
+0001ba06 T MV_UserWriteData	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3389
+0001ba8c T Communication_Effect_0x11	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3456
+0001bc76 T Communication_Effect_0xfd	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3650
+0001bc92 T Communication_Effect_0x80	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3659
+0001bd5a T Communication_Effect_0xff	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3703
+0001bdd2 T Communication_Effect_GainControl	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3862
+0001bec0 T Comm_Effect_AutoTune	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3917
+0001bfd8 T Communication_Effect_AutoTune	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3984
+0001c0a6 T Communication_Effect_PitchShifter	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:4032
+0001c21c T Communication_Effect_PitchShifterPro	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:4118
+0001c3ac T Comm_Effect_Reverb	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:4204
+0001c554 T Communication_Effect_Reverb	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:4309
+0001c650 T Communication_Effect_SilenceDector	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:4361
+0001c704 T Communication_Effect_ThreeD	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:4407
+0001c84a T Communication_Effect_VB	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:4568
+0001ca4a T Communication_Effect_VBClassic	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:4736
+0001cc02 T Communication_Effect_StereoWindener	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:4829
+0001cd2c T Communication_Effect_Delay	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:4903
+0001d086 T Communication_Effect_HarmonicExciter	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:5096
+0001d294 T Communication_Effect_Vocal_Cut	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:5203
+0001d3d6 T Communication_Effect_Vocal_Remove	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:5275
+0001d582 T Communication_Effect_Chorus	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:5363
+0001d8b6 T Communication_Effect_Phase	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:5514
+0001d982 T Communication_Effect_PlateReverb	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:5566
+0001dd34 T Comm_Effect_ReverbPro	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:5748
+0001df3c T Communication_Effect_ReverbPro	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:5844
+0001e0e6 T Communication_Effect_PingPong	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:5909
+0001e4a6 T Communication_Effect_AutoWah	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:6988
+0001e74e T Communication_Effect_Echo	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:7121
+0001ed18 T Communication_Effect_VoiceChanger	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:7386
+0001eec2 T Communication_Effect_VoiceChangerPro	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:7480
+0001f06c T Comm_Effect_Expander	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:7572
+0001f214 T Commuinication_Effect_Expander	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:7669
+0001f2ec T Communication_Effect_FreqShifter	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:7721
+0001f432 T Communication_Effect_HowlingDector	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:7881
+0001f53c T Comm_Effect_DRC	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:8040
+0001fa6c T Commuinication_Effect_DRC	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:8282
+0001fcb6 T Communication_Effect_EQ	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:8353
+00020248 T Communication_Effect_BlueNS	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:9198
+0002036c T Communication_Effect_After_0x80	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:9269
+000205d0 T Communication_Effect_Config	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:9450
+000207d8 T HIDUsb_Rx	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:9720
+000207f0 T Mic_Enable	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:791
+00020878 T Line_Enable	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:864
+0002099a T DebugUartInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:992
+0002099c T AudioAna_ChannelSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:1103
+00020d68 T GlobalSampeRateSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:1432
+00020dec T PrivateSampeRateSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:1484
+00020e5c T GlobalMclkSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:1538
+00020eb2 T PrivateMclkSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:1596
+00020eee T DefaultParamgsInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:1623
+000211cc T CtrlVarsInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:265
+00021828 T CpuVerification	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:1832
+00021852 T Get_Resampler_Polyphase	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:1907
+00021898 T AudioClkConfig	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:655
+00021926 T AudioADC_ChannelSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:790
+00021a1e T AudioADC_Init	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:861
+00021a74 T AudioADC_RamCfg	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:899
+00021af8 T AudioUSB_InfoInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:940
+00021b72 T IsPcLink	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:1035
+00021bfc T MCPSStart	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:1393
+00021c0a T MCPSStop	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:1405
+00021c46 T AudioDAC_ClearBuff	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:1420
+00021c9a T main	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:247
+00021fc0 T PowerMonitor	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/power_management.c:301
+00021fc2 T PowerProcess	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/power_management.c:316
+00021fc4 T RemindSoundFillStreamCallback	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:332
+0002200c T RemindSound_Get_Init	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:123
+00022030 T RemindSound_GetDataLen	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:143
+00022070 T RemindSound_GetData	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:170
+000220e4 T SoundReminding	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:240
+00022204 T sound_clips_all_crc	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:378
+000222ce T drag_sound_clips_info	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:468
+000223b6 T SoundRemind	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:529
+00022444 T AudioRemind_GetDataX	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:755
+00022468 T report_up_grate	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/upgrade.c:61
+0002249a T Reset_FlagGet_Flash_Boot	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/upgrade.c:85
+000224a4 T GPIO_RegisterResetMask	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/upgrade.c:90
+000224ae T start_up_grate	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/upgrade.c:96
+00022568 T mv_mread_callback_set	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../middleware/audio/src/mvstdio.c:130
+0002256e T mv_mread	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../middleware/audio/src/mvstdio.c:140
+00022648 T mv_meom	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../middleware/audio/src/mvstdio.c:271
+0002264c T mv_fread	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../middleware/audio/src/mvstdio.c:619
+0002265e T mv_ftell	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../middleware/audio/src/mvstdio.c:629
+00022670 T mv_fseek	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../middleware/audio/src/mvstdio.c:634
+00022682 T mv_feof	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../middleware/audio/src/mvstdio.c:639
+00022692 T mv_fsof	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../middleware/audio/src/mvstdio.c:644
+000226c2 T MCUCircular_Config	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../middleware/mv_utils/src/mcu_circular_buf.c:20
+000226ce T MCUCircular_GetSpaceLen	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../middleware/mv_utils/src/mcu_circular_buf.c:28
+000226e4 T MCUCircular_PutData	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../middleware/mv_utils/src/mcu_circular_buf.c:41
+00022734 T MCUCircular_GetDataLen	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../middleware/mv_utils/src/mcu_circular_buf.c:59
+00022752 T MCUCircular_GetData	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../middleware/mv_utils/src/mcu_circular_buf.c:85
+000227c0 t ___start	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/crt0.S:351
+00022810 t Default_Handler	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:54
+00022810 W FFTInterrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W GpioInterrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W I2C_Interrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W I2sInterrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W OS_Trap_Interrupt_SWI	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W PSR_Interrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W RtcInterrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W SDIO0_Interrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W SDIO1_Interrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W SPIM_Interrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W SPIS_Interrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W SWInterrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W SpdifInterrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W Timer3Interrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W Timer4Interrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W Timer5Interrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W Timer6Interrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W UART0_Interrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W USI_Interrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022810 W WakeupInterrupt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:56
+00022812 T ExceptionCommHandler	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:60
+0002281c T __c_init	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:193
+00022854 T __cpu_init	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:220
+00022906 T HardwareStackProtectEnable	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:328
+0002292c T __init	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:348
+0002294e T GIE_ENABLE	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/interrupt.c:9
+00022958 T GIE_DISABLE	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/interrupt.c:14
+00022966 T GIE_STATE_GET	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/interrupt.c:20
+0002296e T NVIC_EnableIRQ	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/interrupt.c:64
+00022986 T NVIC_DisableIRQ	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/interrupt.c:76
+000229a0 T Timer2Init	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../timer/timer.c:130
+000229d6 T LedSegDisplay	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/led_display.c:46
+000229e4 T LedDisplay	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:327
+000229e6 T DACVolumeSmoothProcess	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:570
+000229e8 T MicVolSmoothProcess	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:841
+000229ea T DetectEarPhone	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:1079
+000229ec T DetectMic3Or4Line	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:1290
+000229ee T DetectLineIn	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:1368
+000229f0 T DetectMic	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:1156
+00022aea T Power_On_Init	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:89
+00022b08 T HWDeviceDected	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:121
+00022baa T MiscDeviceProcess	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:182
+00022bfa T HWDeviceDected_Init	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:263
+00022c0c T LedDisplayOff	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:300
+00022c10 T UpdataParamasToSpi	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:1432
+00022cc0 T AudioEffectListJudge	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:1537
+00022e46 T UsbLoadAudioMode	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:1834
+00022efa T GetAudioEffectMaxValue	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:1969
+00022f70 T LoadAudioMode	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:1751
+00023060 T LoadEqMode	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:2447
+00023106 T EqModeSet	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:2507
+0002312e T MicVolSmoothInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:656
+000231d0 T DmaChannelAutoAssociate	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:2748
+00023204 T printf_effect_status	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:3155
+00023206 T PrintMallocMap	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:3213
+00023208 T PrintMallocFail	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:3655
+0002320a T PrintAnaInputError	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:4194
+0002321e T PrintDmaUseInfo	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:4304
+00023220 t GetRxQueueLen	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_cmd.c:120
+0002324e T SlaveUartInit	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_cmd.c:81
+000232b8 T GetRxQueueData	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_cmd.c:125
+000232e8 T OnDataReceived	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_cmd.c:135
+00023354 T AP80XX_SlaveRcvCmd	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_cmd.c:238
+00023438 T UART1_Comm_Send_Process	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_cmd.c:465
+00023450 T UartSendHandle_Version	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_cmd.c:450
+00023480 T AP80XX_SlaveUartCtrlInit	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_ctrl.c:66
+00023492 T parse_new_protocol	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_ctrl.c:232
+00023a06 T parse0_4byte_cmd	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_ctrl.c:593
+00023a2a T AP80XX_SlaveStateCtrl	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_ctrl.c:615
+00023a6c t DeinterleaveShortBlocks
+00023a70 t aac_decoder_can_continue
+00023a80 t get_num_bits_left.part.2
+00023a8c t buffer_overflow.part.0
+00023a98 t show_uint32_le
+00023aa8 t GetADTSChannelMapping
+00023b14 t DequantBlock
+00023ce8 t Dequantize
+00023e80 t show_bits32.part.5
+00023ea8 t get_bits32.part.4
+00023ed0 t clear_buffer.part.1
+00023eec t buffer_context_init
+00023f14 T GetNumChannelsADIF.lto_priv.93
+00023fb0 T show_bits32
+00024028 T get_bits32
+00024098 T get_sbits25
+000240c0 T show_bits25
+000240e8 T get_bits25
+00024110 T get_bits1
+00024130 T show_uint32_be
+00024144 T get_uint32_be
+00024160 T get_uint32_le
+00024174 T show_uint16_be
+00024184 T get_uint16_be
+0002419c T get_uint16_le
+000241b0 T show_uint8
+000241c0 T get_uint8
+000241d4 T align_byte
+000241e0 t UnpackADTSHeader
+0002436c T skip_bits
+00024374 T get_num_bits_left
+00024398 T clear_buffer
+000243b8 T buffer_overflow
+000243dc t fill_buffer.part.3
+00024464 T fill_buffer
+00024494 t aac_decoder_seek
+0002459c t aac_find_adts_synword
+000245e4 t aac_decoder_fill_buffer
+00024640 t aac_decoder_decode
+000248ac T skip_buffer
+000248f0 t aac_adts_bitrate_calc
+000249bc t aac_prepare.part.0
+00024a00 t aac_prepare
+00024ab4 t aac_decoder_initialize
+00024be8 T audio_decoder_get_error_code
+00024bf8 T audio_decoder_can_continue
+00024c18 T audio_decoder_decode
+00024c38 T audio_decoder_initialize
+00024e8c t wmaSubframeParse.part.3
+00024ea4 t wmaSubframeCalc
+00024ec8 t wmaLpc2WeightMask
+00025144 t wmaSubframeHeaderLpcParse
+00025228 t wmaSubframeHuffmanParse
+00025434 t wmaSubframeHeaderBarkParse
+00025540 t wmaSubFrameHeaderNoisesub
+000256f8 t wmaSubframeHeaderParse.part.2
+00025934 t wmaSubframeHeaderParse
+00025a40 T wmaFindNextPayload.part.1.lto_priv.4
+00025e0c T wmaAsfHeaderParse.part.0.lto_priv.5
+00025eb4 T wmaSubframeParse
+00025f88 t amrnb_decoder_spdec_get_lsp_pol
+00026140 T amrnb_decoder_seek
+00026144 T amrnb_decoder_can_continue
+00026154 T aif_decoder_can_continue
+00026164 t amrnb_decoder_interface_decoder_mms
+0002645c t amrnb_decoder_interface_decode
+00026594 T amrnb_decoder_decode
+00026614 T amrnb_decoder_initialize
+000266f0 T aif_decoder_seek
+0002674c T amrnb_decoder_spdec_lsp_az.lto_priv.40
+000267e4 T amrnb_decoder_spdec_lsp_lsf.lto_priv.42
+00026828 T amrnb_decoder_spdec_pseudo_noise.lto_priv.43
+00026858 T amrnb_decoder_spdec_lsf_lsp.lto_priv.41
+0002688c T amrnb_decoder_spdec_d_plsf_3.lto_priv.44
+00026a58 T amrnb_decoder_spdec_rx_dtx_handler.lto_priv.78
+00026b7c T amrnb_decoder_spdec_amr_reset.lto_priv.45
+00026eb8 T aif_decoder_preview
+0002702c t get_sr_golomb_flac
+00027068 t decode_residuals
+0002717c t decode_subframe_lpc
+00027344 t decode_subframe_fixed
+00027468 T decode_subframe2
+00027a40 T decode_subframe
+00027b98 T decode_metadata
+00028024 T get_utf8
+00028090 T ape_decoder_initialize.part.1.lto_priv.33
+00028108 T init_frame_decoder.part.0.lto_priv.34
+00028120 T mp3_decoder_windowing
+00028b34 T mp3_decoder_imdct_18
+00028f58 T mp3_decoder_imdct_6
+00029130 T mp3_decoder_reorder_alias_576
+000292cc T mp3_decoder_requantization
+000295f8 T mpx_fill_buffer.part.0.lto_priv.29
+00029734 t R4FirstPass
+0002979c t BitReverse
+00029894 t DecodeNextElement.part.2
+000298b4 t DecodeFillElement
+0002990c t R4Core
+00029a64 t R8FirstPass
+00029bd4 t DecodeDataStreamElement
+00029c2c t DecodeChannelPairElement
+00029ccc T aif_header_parse
+00029d28 T af_convert_from_ieee_extended
+00029e0c T DecodeHuffmanScalar
+00029e48 t UnpackPairsEsc
+00029f4c t UnpackPairsNoEsc
+0002a000 t UnpackQuads
+0002a0f4 T DecodeSpectrumShort
+0002a264 T DecodeSpectrumLong
+0002a3f8 T R4FFT
+0002a458 T DecodeProgramConfigElement
+0002a648 T DecodeNextElement
+0002a6f0 t amrnb_decoder_spdec_energy_old
+0002a770 t amrnb_decoder_spdec_gc_pred_average_limited
+0002a7d0 t amrnb_decoder_spdec_gc_pred
+0002a95c T amrnb_decoder_spdec_energy_new.lto_priv.51
+0002a9b0 T amrnb_decoder_spdec_agc2.lto_priv.53
+0002aa68 T amrnb_decoder_spdec_sqrt_l_exp.lto_priv.55
+0002aac4 T amrnb_decoder_spdec_ph_disp.lto_priv.56
+0002acec T amrnb_decoder_spdec_cb_gain_average.lto_priv.57
+0002af28 T amrnb_decoder_spdec_int_lsf.lto_priv.58
+0002afb0 T amrnb_decoder_spdec_d_gain_code.lto_priv.60
+0002b0b8 T amrnb_decoder_spdec_dec_gain.lto_priv.63
+0002b1f4 T amrnb_decoder_spdec_ec_gain_pitch_update.lto_priv.61
+0002b230 T amrnb_decoder_spdec_gmed_n.lto_priv.79
+0002b288 T amrnb_decoder_spdec_ex_ctrl.lto_priv.54
+0002b340 T amrnb_decoder_spdec_ec_gain_code.lto_priv.59
+0002b3ac T amrnb_decoder_spdec_ec_gain_pitch.lto_priv.62
+0002b3e0 T amrnb_decoder_spdec_decode_10i40_35bits.lto_priv.64
+0002b464 T amrnb_decoder_spdec_decode_8i40_31bits.lto_priv.65
+0002b4cc T amrnb_decoder_spdec_decode_4i40_17bits.lto_priv.66
+0002b564 T amrnb_decoder_spdec_decode_3i40_14bits.lto_priv.67
+0002b5e8 T amrnb_decoder_spdec_decode_2i40_11bits.lto_priv.68
+0002b664 t mp3_scale_factors_parse
+0002bb6c t mp3_side_info_parse
+0002be08 t mp2_samples_decode
+0002bea8 T mp3_audio_data_parse
+0002c114 T mp2_audio_data_parse
+0002c738 T mpx_header_parse
+0002c858 T mpx_header_check
+0002c8c4 T mpx_fill_buffer
+0002c8f8 T mpx_find_sync_word
+0002c93c T mpx_skip_buffer_to
+0002c944 T aif_header_parse.part.0.lto_priv.30
+0002cbd0 t mp4_descr_length_get
+0002cc00 t mp4_esds_atom_parse
+0002ccc4 t DecWindowOverlapShort
+0002cfa4 t DecWindowOverlapLongStop
+0002d0ec t DecWindowOverlapLongStart
+0002d238 t DecWindowOverlap
+0002d388 T mp4_atom_header_read
+0002d3c4 t mp4_mp4a_atom_parse
+0002d44c t mp4_stsd_atom_parse
+0002d4d8 t mp4_stbl_atom_parse
+0002d5b0 t mp4_minf_atom_parse
+0002d63c t mp4_mdia_atom_parse
+0002d6c8 t mp4_trak_atom_parse
+0002d754 T mp4_moov_atom_parse
+0002d8a8 T IMDCT
+0002da40 T UnpackADIFHeader
+0002dbb8 t DecodeOneScaleFactor
+0002dbf4 t aac_mp4_next_chunk_get.part.3
+0002dc14 t mp4_general_audio_specific_config.part.2
+0002dc2c t mp4_general_audio_specific_config
+0002dc74 t mp4_stco_atom_parse.part.1
+0002dc90 t mp4_ilst_atom_parse
+0002dde4 t mp4_meta_atom_parse
+0002de74 T DecodeTNSInfo.lto_priv.87
+0002e018 T DecodePulseInfo.lto_priv.88
+0002e064 T DecodeScaleFactors.lto_priv.89
+0002e0f8 T DecodeSectionData.lto_priv.90
+0002e16c T DecodeICSInfo
+0002e204 T mp4_atom_header_read.part.0.lto_priv.92
+0002e288 T aac_mp4_next_chunk_get
+0002e524 T aac_mp4_header_parse
+0002e6c4 T mp4_udta_atom_parse
+0002e74c T mp4_audio_specific_config
+0002e878 T mp4_stco_atom_parse
+0002ea28 T mp4_stsc_atom_parse
+0002eb74 t wmaPseudoFloatDiv.part.1
+0002ebbc t wmaPseudoFloatInt2Pf.part.0
+0002ec08 t wmaFFT4IMDCT
+0002ede8 T wmaPseudoFloatDiv
+0002ee04 T wmaPseudoFloatPowMinusQuater
+0002ee74 T wmaPseudoFloatInt2Pf
+0002ee90 T wmaPseudoFloatPow10
+0002ef2c T wmaReadHuff4RunLevel
+0002efc8 T wmaReadHuff4MaskNoise
+0002f01c T wmaSubframeCalcWindowing.lto_priv.0
+0002f274 T wmaSubframeCalcIMDCT.lto_priv.1
+0002f540 T wmaSubframeCalcMultiChannelTransform.lto_priv.2
+0002f5ac T wmaSubframeCalcInverseQuantization.lto_priv.3
+0002fedc T wma_decoder_can_continue
+0002feec t wav_decoder_decode.part.0
+0002fef8 T wav_decoder_can_continue
+0002ff08 t PostMultiplyRescale
+00030030 t PreMultiplyRescale
+000300e8 t DCT4.part.0
+00030114 t PostMultiply
+000301c0 t PreMultiply
+00030268 T wma_decoder_seek
+00030354 T wav_decoder_seek
+000303b0 t wav_decoder_is_dts_stream
+00030488 T wma_decoder_decode
+00030788 T wma_decoder_initialize
+00030854 t wav_decoder_preview
+00030978 T wav_decoder_initialize
+0003098c T wav_decoder_decode
+00030bd0 T DCT4
+00030c00 T wav_header_parse.part.0.lto_priv.31
+00030da4 t float32dec
+00030e1c T aif_decoder_decode
+000311fc T aif_decoder_initialize
+00031210 t FilterRegion
+000312a4 t DecodeLPCCoefs
+0003131c t StereoProcessGroup
+00031510 t StereoProcess.part.0
+000315ec t InvRootR
+00031630 t ScaleNoiseVector
+000316fc t DecodeGainControlInfo
+000317b0 t DecodeICS
+000318b8 T TNSFilter
+00031b18 T StereoProcess
+00031b4c T PNS
+00031e0c T DecodeICSInfo.part.0.lto_priv.91
+00031e74 T DecodeNoiselessData
+00031ef8 t amrnb_decoder_spdec_dtx_dec_activity_update
+00031f98 t amrnb_decoder_spdec_bgn_scd
+000320f0 T amrnb_decoder_spdec_agc.lto_priv.47
+00032224 T amrnb_decoder_spdec_residu40.lto_priv.49
+00032390 T amrnb_decoder_spdec_decode_amr.lto_priv.46
+00032e9c T mpx_decoder_dctii
+00033f34 T mp3_decoder_imdct_windowing
+00034128 T ape_decoder_can_continue
+00034138 t predictor_decode_stereo
+00034458 t predictor_decode_mono
+00034594 T ape_decoder_seek
+0003463c T ape_decoder_initialize
+00034660 t do_apply_filter_3980
+00034858 t apply_filter
+00034884 t entropy_decode3980
+00034cdc t entropy_decode
+00034da0 t decode_chunk
+00034e94 t init_entropy_decoder
+00034f30 t init_frame_decoder
+00034f50 T ape_decoder_decode
+00035060 T do_init_filter
+00035114 T init_predictor_decoder
+000351d0 t sbc_bit_allocation.part.1
+00035438 t sbc_bit_allocation
+0003561c t sbc_decode_frame.part.2
+00035690 t sbc_frame_header.part.0
+000356c8 T sbc_synthesize_eight.lto_priv.6
+000358b4 T sbc_synthesize_four.lto_priv.7
+00035a70 T sbc_find_synword
+00035aac T sbc_frame_header
+00035b90 T sbc_decode_frame
+00035cf4 T mp3_huffman_decode
+000360f0 T flac_decoder_can_continue
+00036100 T mp3_decoder_decode
+00036590 T flac_decoder_seek
+0003669c T mp3_decoder_initialize
+00036db0 t flac_decoder_initialize.part.0
+00036e14 T flac_decoder_initialize
+00036e38 t decode_frame
+00037058 T flac_decoder_decode
+0003711c t amrnb_decoder_spdec_post_process
+00037254 t amrnb_decoder_spdec_post_filter_reset
+00037294 t amrnb_decoder_spdec_amr_init
+000372c0 t amrnb_decoder_spdec_post_filter
+00037568 T parse_header
+00037764 T get_uint8_from_32le
+00037790 T amrnb_decoder_spdec_syn_filt_overflow.part.6.lto_priv.82
+000377a8 T amrnb_decoder_spdec_dtx_dec.isra.5.lto_priv.77
+00037e04 T amrnb_decoder_spdec_amr_reset.part.4.lto_priv.84
+00037e80 T amrnb_decoder_spdec_inv_sqrt.part.0.lto_priv.50
+00037ed0 T amrnb_decoder_spdec_frame_init
+00037f08 T amrnb_decoder_spdec_frame_reset
+00037f3c T amrnb_decoder_spdec_decode_frame
+00037f88 t amrnb_decoder_spdec_decompress10
+00037ff8 T amrnb_decoder_spdec_decode_2i40_9bits.lto_priv.69
+00038074 T amrnb_decoder_spdec_decompress_codewords.lto_priv.81
+000380f0 T amrnb_decoder_spdec_dec_lag6.lto_priv.71
+0003816c T amrnb_decoder_spdec_pred_lt_3or6_40.lto_priv.70
+000382b0 T amrnb_decoder_spdec_dec_lag3.lto_priv.72
+00038358 T amrnb_decoder_spdec_d_plsf_5.lto_priv.74
+000385b4 T amrnb_decoder_spdec_int_lpc_1to3.lto_priv.75
+00038650 T amrnb_decoder_spdec_int_lpc_1and3.lto_priv.73
+000386c8 T amrnb_decoder_spdec_lsp_avg.lto_priv.52
+000386fc T amrnb_decoder_spdec_syn_filt_overflow.lto_priv.48
+000387bc T amrnb_decoder_spdec_syn_filt.lto_priv.35
+000388c0 T amrnb_decoder_spdec_build_cn_param.lto_priv.76
+00038a68 T amrnb_decoder_spdec_build_cn_code.lto_priv.36
+00038abc T amrnb_decoder_spdec_pow2.lto_priv.37
+00038b0c T amrnb_decoder_spdec_log2_norm.lto_priv.80
+00038b50 T amrnb_decoder_spdec_log2.lto_priv.38
+00038b90 T amrnb_decoder_spdec_a_refl.lto_priv.39
+00038c8c T sbc_decoder_can_continue
+00038c9c T mp3_decoder_can_continue
+00038cac T sbc_decoder_seek
+00038d00 t sbc_decoder_preview
+00038e58 T sbc_decoder_initialize
+00038e6c T sbc_decoder_decode
+00039014 T mp3_decoder_seek
+00039110 T wav_adpcm_decode
+00039284 T wav_header_parse
+000392d0 T wav_info_parse
+00039430 T ulaw2pcm
+00039460 T alaw2pcm
+000394a4 T mp3_id3_v2_parse
+000399a8 T mp3_id3_v1_parse
+00039ab0 T mp3_decoder_calculate_frame_length.isra.0.lto_priv.32
+00039af4 t wmaAsfFindHeaderSubObject
+00039b48 T wmaFillBuffer
+00039b88 T wmaSkipBufferFrom
+00039d7c T wmaFindNextPayload
+00039e58 T wmaSkipBuffer
+00039ea8 T wmaStartWithNextPayload
+00039f60 T wmaAsfHeaderParse
+0003a2b8 T wmaDecoderContextInit
+0003aa40 T skip_bits_to
+0003aa44 T get_buffer_len_in_bit
+0003aa4c T get_bits_pointer
+0003aa50 T sbc_subband_synthesis_filter
+0003aa78 t mpx_decoder_calc.part.2
+0003aab0 t mp3_decoder_joint_stereo.part.1
+0003ae04 t mpx_decoder_subband_synthesis
+0003af30 T mp3_huffman_count1_table_lookup
+0003afe4 T mp3_huffman_bigvalue_table_lookup
+0003b084 T mp3_decoder_pow43.part.0.lto_priv.28
+0003b194 T mpx_decoder_calc
+0003b1fc T ldexp
+0003b258 T ADC_Enable
+0003b26a T ADC_ClockDivSet
+0003b284 T ADC_VrefSet
+0003b308 T ADC_ModeSet
+0003b32a T ADC_Calibration
+0003b376 T ADC_SingleModeDataGet
+0003b3b2 T AudioADC_LREnable
+0003b4a8 T AudioADC_Enable
+0003b4c6 T AudioADC_ChannelSwap
+0003b4fc T AudioADC_HighPassFilterConfig
+0003b510 T AudioADC_HighPassFilterSet
+0003b546 T AudioADC_Clear
+0003b55c T AudioADC_SampleRateGet
+0003b5e0 T AudioADC_SampleRateSet
+0003b716 T AudioADC_FadeTimeSet
+0003b772 T AudioADC_FadeEnable
+0003b7a8 T AudioADC_FadeDisable
+0003b7de T AudioADC_DigitalMute
+0003b832 T AudioADC_SoftMute
+0003b8be T AudioADC_VolSet
+0003b91c T AudioADC_VolSetChannel
+0003b992 T AudioADC_AnaInit
+0003b9de T AudioADC_PGASel
+0003bc8e T AudioADC_PGAGainSet
+0003c0a2 T AudioADC_MicBias1Enable
+0003c0ba T AudioADC_MicBias2Enable
+0003c0d2 T AudioADC_PGAMode
+0003c100 T AudioADC_PGADiffGainSel
+0003c12a T AudioADC_PGAZeroCrossEnable
+0003c1e0 T AudioADC_AGCChannelSel
+0003c2b8 T AudioADC_AGCGainOffset
+0003c2ee T AudioADC_AGCMaxLevel
+0003c328 T AudioADC_AGCTargetLevel
+0003c366 T AudioADC_AGCMaxGain
+0003c3ac T AudioADC_AGCMinGain
+0003c3f2 T AudioADC_AGCFrameTime
+0003c42c T AudioADC_AGCHoldTime
+0003c482 T AudioADC_AGCAttackStepTime
+0003c4ca T AudioADC_AGCDecayStepTime
+0003c526 T AudioADC_AGCNoiseThreshold
+0003c558 T AudioADC_AGCNoiseGateEnable
+0003c594 T AudioADC_AGCNoiseGateMode
+0003c5ca T AudioADC_AGCNoiseHoldTime
+0003c61c T AudioADC_VcomConfig
+0003c680 T BACKUP_WriteEnable
+0003c696 T BACKUP_WriteDisable
+0003c6a2 T BACKUP_NVMInit
+0003c6ee T Chip_Version
+0003c6f8 T Chip_VMIDDetectDisable
+0003c70a T Chip_LDOOffDisable
+0003c770 T FlashPortGet
+0003c78a T Chip_VINVBatVTHSet
+0003c7c2 T Chip_Init
+0003c81a T permission_rule
+0003c8ea T Clock_Config
+0003c9f4 T WaitOscillateWork
+0003ca2e T Clock_SarADCClkDivSet
+0003ca40 T Clock_Pll5ClkDivSet
+0003ca52 T Clock_SPIMClkDivSet
+0003ca64 T Clock_SDIO0ClkDivSet
+0003ca76 T Clock_SDIO1ClkDivSet
+0003ca88 T Clock_RcFreqGet
+0003cb02 T Clock_PllLock
+0003cc7a T Clock_SysClkSelect
+0003ccd8 T Clock_UARTClkSelect
+0003cd02 T Clock_Module1Enable
+0003cd12 T Clock_Module2Enable
+0003cd22 T Clock_AudioPllClockSet
+0003cdac T Clock_AudioPllClockAdjust
+0003cdd2 T Clock_AudioMclkSel
+0003ce86 T EnableMPU
+0003cee8 T DisableMPU
+0003cefa T EnableIDCache
+0003cf3c T DisableIDCache
+0003cf7e T DataCacheInvalidAll
+0003cf88 T DataCacheRangeInvalid
+0003cfee t AudioDAC0_ChannelEnable
+0003d056 t AudioDAC1_ChannelEnable
+0003d09a T AudioDAC_Enable
+0003d0b8 T AudioDAC_DitherEnable
+0003d0d6 T AudioDAC_DitherDisable
+0003d0f4 T AudioDAC_ScrambleEnable
+0003d112 T AudioDAC_ScrambleDisable
+0003d130 T AudioDAC_Pause
+0003d14e T AudioDAC_Run
+0003d16c T AudioDAC_DoutModeSet
+0003d17e T AudioDAC_EdgeSet
+0003d1c4 T AudioDAC_ScrambleModeSet
+0003d1ee T AudioDAC_DsmOutdisModeSet
+0003d218 T AudioDAC_ZeroNumSet
+0003d22c T AudioDAC_SampleRateGet
+0003d2b0 T AudioDAC_SampleRateSet
+0003d3f6 T AudioDAC_Reset
+0003d418 T AudioDAC_FadeTimeSet
+0003d480 T AudioDAC_FadeEnable
+0003d4b2 T AudioDAC_FadeDisable
+0003d4e4 T AudioDAC_DigitalMute
+0003d524 T AudioDAC_SoftMute
+0003d590 T AudioDAC_VolSet
+0003d5de T AudioDAC_VmidChargeOp
+0003d614 t AudioDAC0_PowerOn
+0003d70c t AudioDAC1_PowerOn
+0003d7bc T AudioDAC_ClkEnable
+0003d7ea T AudioDAC_FuncReset
+0003d818 T AudioDAC_BIASPowerCtrl
+0003d83a T AudioDAC_SCFMute
+0003d880 T AudioDAC_IBSelect
+0003d8ca T AudioDAC_AllPowerOn
+0003d9e6 T AudioDAC_AllChannelEnable
+0003da72 T AudioDAC_PowerOn
+0003da94 T AudioDAC_ChannelEnable
+0003dab2 T DMA_ChannelAllocTableSet
+0003dac0 T DMA_ChannelEnable
+0003daec T DMA_ChannelDisable
+0003db1a T DMA_CircularConfig
+0003dcfe T DMA_CircularDataLenGet
+0003dd70 T DMA_CircularSpaceLenGet
+0003de50 T DMA_CircularWritePtrSet
+0003de84 T DMA_CircularDataPut
+0003dfee T DMA_CircularReadPtrSet
+0003e020 T DMA_CircularDataGet
+0003e1c6 T Efuse_ReadDataDisable
+0003e1dc T Efuse_ReadData
+0003e240 T FFT_Init
+0003e2c0 T FFT_Start
+0003e2e2 T FFT_IsDone
+0003e2f8 T FFT_IsWorking
+0003e30a T GPIO_RegA18OutdsSet8mA
+0003e316 T GPIO_RegOneBitGet
+0003e32a T GPIO_PortBModeSet
+0003e578 T OTG_PortEnableDPPullUp
+0003e59e T OTG_PortDisableDPPullUp
+0003e5c4 T OTG_PortDisablePullDown
+0003e5ea T OTG_PortSetSpeed
+0003e610 T OTG_PortSetDetectMode
+0003e61a t OTG_DeviceWaitEnd
+0003e690 T OTG_DeviceStallSend
+0003e704 T OTG_DeviceEndpointReset
+0003e7c0 T OTG_DeviceAddressSet
+0003e7fa T OTG_DeviceInit
+0003e888 T OTG_DeviceBusEventGet
+0003e892 T OTG_DeviceControlSend
+0003e8ec T OTG_DeviceControlReceive
+0003e966 T OTG_DeviceSetupReceive
+0003e9bc T OTG_DeviceISOSend
+0003e9f4 T OTG_DeviceISOReceive
+0003ea46 T OTG_DeviceInterruptSend
+0003ea90 T UsbInterrupt
+0003eafe T OTG_EndpointInterruptEnable
+0003eb32 T LoadFIFOData
+0003eb98 T UnloadFIFOData
+0003ebfe T Power_CurrentLimitcConfig
+0003eca8 T Power_PowerModeConfig
+0003ee08 T Remap_AddrRemapSet
+0003ee90 T Remap_AddrRemapDisable
+0003eebe T Remap_InitTcm
+0003eeee T Remap_DisableTcm
+0003ef02 T SysTickInit
+0003ef2c T SysTickDeInit
+0003ef40 W SystickInterrupt
+0003ef58 T SysTimerIntFlagClear
+0003ef66 T ClockFreqGet
+0003efa8 T Timer_ClockSel
+0003efec T Timer_Config
+0003f188 T Timer_Start
+0003f200 t UART_BaudClkGet
+0003f236 T UART0_Init
+0003f3f6 T UART1_Init
+0003f5b6 T UART1_RecvByte
+0003f5dc T UART0_Send
+0003f64e T UART1_Send
+0003f6c0 T UART0_SendByte
+0003f700 T UART1_SendByte
+0003f740 T UART0_IOCtl
+0003fc60 T UART1_IOCtl
+00040180 T WDG_Enable
+000401b8 T WDG_Feed
+000401dc T resampler_init
+000406dc T resampler_apply
+000436b4 T resampler_polyphase_init
+00043a1c T resampler_polyphase_apply
+00044460 T vocal_cut_init
+000445f8 T vocal_cut_apply
+00044b30 t auto_tune_configure_key
+00044c10 T auto_tune_init
+00044d0c T auto_tune_apply
+000453d6 T auto_wah_init
+000455a4 T auto_wah_apply
+000457b8 T blue_ns_core_init
+0004585e T blue_ns_init
+000458bc T blue_ns_init_128
+000458de T blue_ns_init_256
+000458ea T blue_ns_init_512
+000458f6 T chorus_init
+000459b8 T chorus_apply
+00045b86 T drc_init
+00045fbe T drc_apply_internal
+00046574 T drc_apply
+0004657e T echo_init
+0004669e T echo_apply
+000469b6 T exciter_init
+00046ad6 T exciter_apply
+00046d1a T expander_init
+00046e28 T expander_apply
+00046f66 T expander_set_threshold
+00046f88 T fast2db
+00046fc4 T fast2binary
+0004701a T permission_check
+00047056 T gen_butterworth_filters_order1
+00047120 T gen_butterworth_filters_order2
+00047242 T gen_butterworth_filters_order3
+00047438 T gen_elliptic_filters
+0004774a T gen_linkwitz_riley_filters_order2
+00047824 T freqshifter_init
+00047888 T freqshifter_apply
+00047b98 T is_howling_freq
+00047c38 T howling_suppressor_init
+00047c52 T howling_suppressor_apply
+00048160 T pcm_delay_init
+000481dc T pcm_delay_apply
+0004843c T pingpong_init
+000484ae T pingpong_apply
+00048728 t modulatingLatticeAllpass
+00048810 t latticeAllpass
+00048852 T plate_reverb_configure
+0004893a T plate_reverb_init
+00048c12 T plate_reverb_apply
+00049454 T silence_detector_init
+000494aa T silence_detector_apply
+000494ee T stereo_widener_init
+000495c4 T stereo_widener_apply
+0004978a T three_d_init
+00049820 T three_d_apply
+00049952 T vb_init
+00049b1e T vb_apply
+0004a25c T vb_classic_init
+0004a32e T vb_classic_apply
+0004a79c T eq_init
+0004ad3c T eq_init_float
+0004b2dc T eq_configure_pregain
+0004b33c T eq_configure_filters
+0004b82c T eq_apply
+0004e848 T eq_clear_delay_buffer
+0004e894 T pitch_shifter_configure
+0004ede8 T pitch_shifter_init
+0004f650 T pitch_shifter_apply
+00055968 T pitch_shifter_pro_init
+00055b1c T pitch_shifter_pro_apply
+000576b0 T reverb_init
+00057a00 T reverb_configure
+00057b88 T reverb_apply
+00058244 T reverb_pro_init
+0005cd28 T reverb_pro_context_size
+0005cd30 T reverb_pro_apply
+000602a4 T vocal_remover_init
+000603b0 T vocal_remover_apply
+000613cc T voice_changer_init
+00061578 T pitch_detection
+000625d8 T voice_changer_apply
+00065c7c T voice_changer_pro_init
+00065dc4 T voice_changer_pro_apply
+00067c1c T adpcm_encode_block_mono
+00067ce8 T adpcm_decode_block_mono
+00067d7e T adpcm_encode_block_stereo
+00067e66 T adpcm_decode_block_stereo
+00067f30 T adpcm_encode_block32_mono
+00067f3a T adpcm_decode_block32_mono
+00067f44 T adpcm_encode_block32_stereo
+00067f4e T adpcm_decode_block32_stereo
+00067f58 T nds_cmag_s32
+00068230 T nds32_cos_q15
+00068294 T nds32_sin_q15
+000682f8 T nds32_atan2_q31
+00068430 T udiv_qrnnd	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/libdsp-bsp-v4_1_0-branch/build_dir/./../libdsp/utils/udiv_qrnnd.S:80
+00068460 T nds32_fudiv_qrnnd	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/libdsp-bsp-v4_1_0-branch/build_dir/./../libdsp/utils/fudiv_qrnnd.S:59
+000684b8 T floor
+000685f6 T tan
+00068656 T ceilf
+0006870c T cosf
+00068920 T floorf
+000689d4 T log2f
+000689ec T roundf
+00068a4c T sinf
+00068c94 T tanf
+00068ce8 T exp
+00068de4 T sqrt
+00068e90 T expf
+00069090 T logf
+00069250 T powf
+00069a50 T sinhf
+00069b28 T __ieee754_exp
+00069e6e T __ieee754_rem_pio2
+0006a27c T __ieee754_sqrt
+0006a3ea T __ieee754_rem_pio2f
+0006a6c4 T __ieee754_sinhf
+0006a7d4 T __mathlib_flt_infnan2
+0006a7dc T __mathlib_flt_infnan
+0006a7e4 T __mathlib_flt_underflow
+0006a7f4 T __mathlib_flt_overflow
+0006a808 T __mathlib_flt_invalid
+0006a81c T __mathlib_flt_divzero
+0006a83c T __ieee_status
+0006a840 T __kernel_rem_pio2
+0006af2c T __kernel_tan
+0006b354 T __kernel_rem_pio2f
+0006b884 T __kernel_tanf
+0006bafc T ref__mathlib_rredf2
+0006bc64 T fabs
+0006bc74 T finite
+0006bc86 T __fpclassifyd
+0006bcda T matherr
+0006bcde T scalbn
+0006bdc0 T copysignf
+0006bdd8 T expm1f
+0006c0f6 T fabsf
+0006c104 T finitef
+0006c116 T __fpclassifyf
+0006c158 T scalbnf
+0006c242 T __ieee754_expf
+0006c452 T copysign
+0006c470 T __divdi3	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/config/nds32/lib1asmsrc-mculib.S:451
+0006c4b0 T __udivdi3	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/config/nds32/lib1asmsrc-mculib.S:818
+0006c4b4 t fudiv_qrnnd	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/config/nds32/lib1asmsrc-mculib.S:961
+0006c50c T __udivmoddi4	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/config/nds32/lib1asmsrc-mculib.S:1152
+0006c664 T __fixdfsi	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/config/nds32/lib1asmsrc-mculib.S:3666
+0006c6b8 T __fixunsdfsi	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/config/nds32/lib1asmsrc-mculib.S:3929
+0006c708 T __adddf3	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/adddf3.c:35
+0006cc98 T __divdf3	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/divdf3.c:35
+0006d148 T __eqdf2	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/eqdf2.c:35
+0006d148 T __nedf2	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/eqdf2.c:36
+0006d1b2 T __gedf2	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/gedf2.c:35
+0006d1b2 T __gtdf2	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/gedf2.c:36
+0006d256 T __ledf2	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/ledf2.c:35
+0006d256 T __ltdf2	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/ledf2.c:36
+0006d2fc T __muldf3	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/muldf3.c:35
+0006d6e8 T __subdf3	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/subdf3.c:35
+0006dc98 T __floatsidf	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/floatsidf.c:36
+0006dd02 T __extendsfdf2	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/extendsfdf2.c:36
+0006dda8 T __truncdfsf2	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/truncdfsf2.c:36
+0006deba T __errno
+0006dec0 T _fclose_r
+0006df46 T __sflush_r
+0006e06c T _fflush_r
+0006e090 T fflush
+0006e0ac T _cleanup_r
+0006e0b8 T __sinit
+0006e192 T __sfp_lock_acquire
+0006e194 T __sfp_lock_release
+0006e196 T _fread_r
+0006e28a T fread
+0006e2a4 T fseek
+0006e2ba T _fseeko_r
+0006e536 T _fstat_r
+0006e556 T ftell
+0006e564 T _ftello_r
+0006e5dc T _fwalk
+0006e618 T _fwalk_reent
+0006e658 T __smakebuf_r
+0006e738 T memcmp
+0006e770 T memcpy
+0006e79c T memmove
+0006e84c T memset
+0006e87c T _free_r
+0006e8f0 T _malloc_r
+0006e996 T rand
+0006e9d0 t lflush
+0006e9e6 T __srefill_r
+0006ead4 T _sbrk_r
+0006eaf2 T __sread
+0006eb16 T __swrite
+0006eb4c T __sseek
+0006eb72 T __sclose
+0006eb80 T strncmp
+0006eb98 T _write_r
+0006ebba T _close_r
+0006ebd8 T _isatty_r
+0006ebf6 T _lseek_r
+0006ec18 T _read_r
+0006ec3c T _close
+0006ec44 T _read
+0006ec4c T _write
+0006ec54 T _lseek
+0006ec5c T _fstat
+0006ec64 T _isatty
+0006ec78 T _sbrk
+0006eca8 T __syscall_error_handler
+0006edc8 R DeviceQualifier	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:41
+0006edd4 R InterFaceNum_AUDIO_SURROUND_7	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:645
+0006eddc R ConfigDescriptor_AUDIO_SURROUND_7	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:548
+0006eed4 R InterFaceNum_AUDIO_HID_KEY	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:546
+0006eedc R ConfigDescriptor_AUDIO_HID_KEY	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:510
+0006ef80 R InterFaceNum_READER_AUDIO_HID	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:507
+0006ef88 R ConfigDescriptor_READER_AUDIO_HID	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:459
+0006f09c R InterFaceNum_AUDIO_HID_REMOTE	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:455
+0006f0a4 R ConfigDescriptor_AUDIO_HID_REMOTE	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:412
+0006f1a0 R InterFaceNum_AUDIO_GAME_HEADSET	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:408
+0006f1a8 R ConfigDescriptor_AUDIO_GAME_HEADSET	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:361
+0006f2bc R InterFaceNum_AUDIO_HID	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:358
+0006f2c4 R ConfigDescriptor_AUDIO_HID	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:277
+0006f3fc R InterFaceNum_READER_HID	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:272
+0006f404 R ConfigDescriptor_READER_HID	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:258
+0006f438 R InterFaceNum_READER_ADUIO	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:254
+0006f440 R ConfigDescriptor_READER_ADUIO	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:212
+0006f540 R InterFaceNum_HID	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:208
+0006f548 R ConfigDescriptor_HID	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:199
+0006f564 R InterFaceNum_AUDIO_ONLY_MIC	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:195
+0006f56c R ConfigDescriptor_AUDIO_ONLY_MIC	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:168
+0006f5f8 R InterFaceNum_AUDIO_ONLY_AUDIO	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:167
+0006f600 R ConfigDescriptor_AUDIO_ONLY_AUDIO	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:133
+0006f6cc R InterFaceNum_AUDIO	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:130
+0006f6d4 R ConfigDescriptor_AUDIO	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:57
+0006f7bc R InterFaceNum_READER	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:53
+0006f7c4 R ConfigDescriptor_READER	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:43
+0006f7e4 R HidDataReportDescriptor	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:649
+0006f808 R AudioCtrlReportDescriptor	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:673
+0006f82c R DianYin	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../effect_parameter/DianYin.c:2
+0006ffc8 R HanMai	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../effect_parameter/HanMai.c:2
+00070764 R HunXiang	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../effect_parameter/HunXiang.c:2
+00070f18 R HunXiang2	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../effect_parameter/HunXiang2.c:2
+000716cc R MoYin	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../effect_parameter/MoYin.c:2
+00071e68 R NanBianNv	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../effect_parameter/NanBianNv.c:2
+00072604 R NvBianNan	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../effect_parameter/NvBianNan.c:2
+00072da0 R WaWaYin	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../effect_parameter/WaWaYin.c:2
+000735cc R KeyAppTab	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:1727
+00073834 R ADCLevelsMsgTab	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_process.c:47
+00073850 R ADC_CHANNEL_Select_Tab	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/adc_sample.c:97
+00073890 R ADC_CHANNEL_Init_Tab	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/adc_sample.c:53
+00073948 R SupportSampleRateList	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:302
+0007397c R HPCList	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:295
+00073984 R AudioEffectNameList	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:80
+000740c4 R Drc40CommandLen_tab	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:64
+000740d0 r SamplerRatio	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:1888
+00074178 R BassTrebGainTable	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:185
+000741b8 R GAIN_CONTROL_TABLE	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:177
+000742b8 R EXPANDER_DEFAULT_TABLE	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:168
+000742e0 R DRC_DEFAULT_TABLE	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:145
+000743c4 R EQ_DEFAULT_TABLE	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:121
+000745d8 R DeltafTable	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:120
+000745e8 R AutoTuneSnapTbl	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:119
+000745ec R AutoTuneKeyTbl	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:118
+000745fc R DigVolTab_64	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:84
+0007467c R DigVolTab_32	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:76
+000746bc R DigVolTab_16	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:69
+00074734 R EFFECT_TAB	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:33
+00074800 R MPUConfigTable	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../startup/init-default.c:363
+000748e0 R Eq_Classic	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:2129
+00074950 R Eq_Flat	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:2067
+000749cc r poly43hi
+000749e0 r poly43lo
+000749f4 r pow2exp
+00074a14 r pow2frac
+00074a34 r pow43
+00074af4 r pow14
+00074b04 r pow43_14
+00074c04 r channelMapTab
+00074c24 r elementNumChans
+00074c44 r WMA_LSP_CODEBOOK_Q14
+00074d84 r ASF_TOP_DATA_OBJECT_GUID
+00074d9c r dhf_MR122
+00074e10 r dhf_MR102
+00074e60 r dhf_MR795
+00074e90 r dhf_MR74
+00074eb8 r dhf_MR67
+00074ee0 r dhf_MR59
+00074f08 r dhf_MR515
+00074f30 r dhf_MR475
+00074f54 r AMRNB_BITRATE_TABLLE
+00074f64 r block_size
+00074f74 r AMRNB_FRAME_SIZE_TABLE
+00074f84 r order_MR122
+00075354 r order_MR102
+00075684 r order_MR795
+00075b7c r order_MR74
+00075dcc r order_MR67
+00075fe4 r order_MR59
+000761bc r order_MR515
+00076358 r order_MR475
+000764d4 r order_MRDTX
+00076560 r CSWTCH.374
+00076570 r CSWTCH.373
+00076590 r CSWTCH.372
+000765a0 r CSWTCH.371
+000765c0 r table_DTX
+000765cc r table_mute
+000765d8 r table_SID
+000765e4 r dico2_lsf_3
+00077de4 r dico3_lsf_3
+00079de4 r mr515_3_lsf
+0007a5e4 r mr795_1_lsf
+0007bde4 r dico1_lsf_3
+0007c9e4 r pred_fac
+0007ca0c r mean_lsf_3
+0007ca34 r acos_slope
+0007cb34 r cos_table
+0007cc74 r ROOT_TABLE_Q14.2688
+0007cc7c r REQUANT_POW43_EXPONENT_LUT
+0007cd7c r REQUANT_POW43_MANTISSA_LUT
+0007d17c r PRETAB.2687
+0007d194 r ca.2893
+0007d1a4 r cs.2892
+0007d1b4 r SCALE_FACTOR_LONG_2.2935
+0007d1c8 r SCALE_FACTOR_LONG_1.2934
+0007d1f8 r bitrevtab
+0007d28c r bitrevtabOffset
+0007d294 r twidTabEven
+0007da74 r twidTabOdd
+0007ea34 r nfftTab
+0007ea3c r nfftlog2Tab
+0007ea44 r huffTabSpec
+0007f3f8 r huffTabSpecInfo
+0007f52c R sfBandTabLong
+0007f7b8 R sfBandTabLongOffset
+0007f7e8 R sfBandTabShort
+0007f880 R sfBandTabShortOffset
+0007f8b0 r dgray
+0007f8d0 r pdown
+0007f8ec r pred
+0007f8fc r pred_MR122
+0007f90c r table_gain_lowrates
+0007fd0c r table_gain_MR475
+00080d0c r table_gain_highrates
+0008150c r cdown
+00081528 r qua_gain_code
+000816a8 r ph_imp_low_MR795
+00081748 r ph_imp_mid_MR795
+000817e8 r ph_imp_low
+00081888 r ph_imp_mid
+00081928 r sqrt_table
+000819ec r SBQUANT_OFFSETS_4
+00081a0c r SBQUANT_OFFSETS_3
+00081a18 r SBQUANT_OFFSETS_2
+00081a20 r SBQUANT_OFFSETS_1
+00081a40 r SBQUANT_OFFSETS_0
+00081a5c r SAMPLERATE_TABLE
+00081a70 r BITRATE_TABLE
+00081ab8 r QC_TABLE
+00081b84 r OFFSET_TABLE
+00081be0 r SF_TABLE
+00081ce0 r BITALLOC_TABLE
+00081cf0 r SBQUANT_TABLE
+00081d18 r SFLEN_TABLE
+00081d38 r NSFB
+00081d80 r sinWindow
+00082f80 r kbdWindow
+00084180 r .LC0
+00084184 r .LC1
+00084188 R sampRateTab
+000841b8 r predSFBMax
+000841e8 r huffTabScaleFact
+000842dc r huffTabScaleFactInfo
+000842f8 r wmaHuffTab4NoisePower
+000843e0 r wmaHuffTab4Mask
+00084668 r wmaHuffTab4RunLevel6
+00084c10 r wmaHuffTab4RunLevel5
+00085254 r wmaHuffTab4RunLevel4
+00085fe0 r wmaHuffTab4RunLevel3
+0008709c r wmaHuffTab4RunLevel2
+000877cc r wmaHuffTab4RunLevel1
+0008807c R COS8192_Q15
+0008a080 r wmaHuffTab4MaskNoise
+0008a088 r wmaHuffTab4RunLevelRunBits
+0008a0a0 r wmaHuffTab4RunLevelStartBits
+0008a0a8 r wmaHuffTab4RunLevel
+0008a0c0 r POW10_20_FRAC
+0008a110 r POW10_INT
+0008a148 r POW10_16_FRAC
+0008a188 r POW2_4_Q15
+0008a190 r cos4sin4tab
+0008b390 r cos4sin4tabOffset
+0008b398 r cos1sin1tab
+0008bba0 r postSkip
+0008bba8 r nmdctTab
+0008bbb0 r gainBits
+0008bbbc r pow14.lto_priv.85
+0008bbcc r pow14.lto_priv.86
+0008bbec r invQuant4
+0008bc2c r invQuant3
+0008bc6c r tnsMaxBandsLong
+0008bc84 r tnsMaxBandsLongOffset
+0008bc90 r tnsMaxOrderLong
+0008bc94 r sfBandTotalLong
+0008bca0 r tnsMaxBandsShort
+0008bcb8 r tnsMaxBandsShortOffset
+0008bcc4 r tnsMaxOrderShort
+0008bcc8 r sfBandTotalShort
+0008bcd4 r qua_gain_pitch
+0008bd14 R table_speech_bad.lto_priv.83
+0008bd30 r counts_diff_3980
+0008bdb0 r counts_3980
+0008beb4 r mad_huff_quad_table_startbits
+0008beb8 r mad_huff_pair_table_startbits
+0008bed8 r mad_huff_quad_table_linbits
+0008bedc r mad_huff_pair_table_linbits
+0008befc R sfb_8000_mixed.lto_priv.27
+0008bf24 R sfb_8000_short.lto_priv.26
+0008bf4c R sfb_8000_long.lto_priv.25
+0008bf64 R sfb_16000_mixed.lto_priv.24
+0008bf88 R sfb_16000_short.lto_priv.23
+0008bfb0 R sfb_24000_mixed.lto_priv.22
+0008bfd4 R sfb_24000_short.lto_priv.21
+0008bffc R sfb_24000_long.lto_priv.20
+0008c014 R sfb_22050_mixed.lto_priv.19
+0008c038 R sfb_22050_short.lto_priv.18
+0008c060 R sfb_22050_long.lto_priv.17
+0008c078 R sfb_32000_mixed.lto_priv.16
+0008c0a0 R sfb_32000_short.lto_priv.15
+0008c0c8 R sfb_32000_long.lto_priv.14
+0008c0e0 R sfb_48000_mixed.lto_priv.13
+0008c108 R sfb_48000_short.lto_priv.12
+0008c130 R sfb_48000_long.lto_priv.11
+0008c148 R sfb_44100_mixed.lto_priv.10
+0008c170 R sfb_44100_short.lto_priv.9
+0008c198 R sfb_44100_long.lto_priv.8
+0008c1b0 R sfbwidth_table
+0008c21c r SBC_OFFSET8
+0008c23c r SBC_OFFSET4
+0008c24c r sbc_proto_4_40m1
+0008c29c r sbc_proto_4_40m0
+0008c2ec r synmatrix4
+0008c36c r sbc_proto_8_80m1
+0008c40c r sbc_proto_8_80m0
+0008c4ac r synmatrix8
+0008c6ac r SAMPLE_RATE_TABLE
+0008c6c4 r BLOCK_SIZE_TABLE
+0008c6e4 r SAMPLE_SIZE_TABLE
+0008c6ec r gamma4_MR122
+0008c714 r gamma4_gamma3_MR122
+0008c73c r gamma3
+0008c764 r inv_sqrt_table
+0008c828 r past_rq_init
+0008c968 r lsf_hist_mean_scale
+0008c97c r dtx_log_en_adjust
+0008c990 r log2_table
+0008ca14 r pow2_table
+0008ca98 r bitno_MR475
+0008cabc r bitno_MR515
+0008cae4 r bitno_MR59
+0008cb0c r bitno_MR67
+0008cb34 r bitno_MR74
+0008cb5c r bitno_MR795
+0008cb8c r bitno_MR102
+0008cbdc r bitno_MR122
+0008cc50 r window_200_40
+0008d010 r dico5_lsf_5
+0008d410 r dico4_lsf_5
+0008e410 r dico3_lsf_5
+0008f410 r dico2_lsf_5
+00090410 r dico1_lsf_5
+00090c10 r mean_lsf_5
+00090c38 r inter6
+00090d2c r startPos
+00090d3c r SBC_SAMPLING_RATE
+00090d44 r IMA_ADPCM_INDEX_TABLE_4BITS
+00090d4c r IMA_ADPCM_STEP_TABLE
+00090e18 r BARK_FREQS
+00090e4c r BARK_IDX_TAB_F22050_S256
+00090e68 r BARK_IDX_TAB_F32000_S128
+00090e80 r BARK_IDX_TAB_F32000_S512
+00090ea0 r BARK_IDX_TAB_F44100_S128
+00090eb8 r BARK_IDX_TAB_F44100_S512
+00090edc r BARK_IDX_TAB_F22050_S128
+00090ef0 r BARK_IDX_TAB_F32000_S256
+00090f10 r BARK_IDX_TAB_F44100_S256
+00090f30 r ASF_SUB_HEADER_OBJECTS_GUID
+00090f90 r ASF_STREAM_TYPE_AUDIO_MEDIA_GUID
+00090fa0 r ASF_TOP_HEADER_OBJECT_GUID
+00090fb0 r hufftabB
+00090fd0 r hufftabA
+00091008 r hufftab24
+0009130c r hufftab16
+00091630 r hufftab15
+00091928 r hufftab13
+00091c44 r hufftab12
+00091d04 r hufftab11
+00091dd4 r hufftab10
+00091ea0 r hufftab9
+00091f0c r hufftab8
+00091f90 r hufftab7
+00092010 r hufftab6
+00092048 r hufftab5
+0009207c r hufftab3
+0009209c r hufftab2
+000920bc r hufftab1
+000920cc r hufftab0
+000920d0 r mad_huff_quad_table
+000920d8 r mad_huff_pair_table
+00092158 r SUBBAND_SYNTHESIS_WINDOW_COEFS
+00092558 r T_POW_3_Q14.2682
+00092560 r MP3_JOINT_STEREO_IS_TABLE_Q15.2736
+00092570 r MP3_JOINT_STEREO_IS_LSF_TABLE_Q15.2737
+000925b0 r LARGE_FILTER_IMPD
+000965b0 r LARGE_FILTER_IMP
+0009a5b0 r SMALL_FILTER_IMPD
+0009bdb0 r SMALL_FILTER_IMP
+0009ca00 r FILTER_COEF_640_147
+000a1000 r FILTER_COEF_147_640
+000a5610 r FILTER_COEF_320_147
+000a7910 r FILTER_COEF_147_320
+000a9cac r FILTER_COEF_160_441
+000acd6c r FILTER_COEF_441_320
+000afda8 r FILTER_COEF_147_160
+000b1008 r FILTER_COEF_160_147
+000b2188 r FILTER_COEF_80_147
+000b31c8 r FILTER_COEF_40_147
+000b4208 r FILTER_COEF_147_40
+000b521c r FILTER_COEF_1_3
+000b5270 r FILTER_COEF_3_1
+000b52c4 r FILTER_COEF_6_1
+000b536c r FILTER_COEF_1_4
+000b53dc r FILTER_COEF_4_1
+000b544c r FILTER_COEF_2_1
+000b5484 r FILTER_COEF_1_2
+000b54bc r FILTER_COEF_4_3
+000b552c r FILTER_COEF_3_4
+000b55a4 r .LC0
+000b55a8 r FULL_NOTES_X
+000b5608 r FULL_NOTES_G
+000b5640 r FULL_NOTES_g
+000b5678 r FULL_NOTES_F
+000b56b0 r FULL_NOTES_E
+000b56e8 r FULL_NOTES_e
+000b5720 r FULL_NOTES_D
+000b5758 r FULL_NOTES_d
+000b5790 r FULL_NOTES_C
+000b57c8 r FULL_NOTES_B
+000b5800 r FULL_NOTES_b
+000b5838 r FULL_NOTES_A
+000b5870 r FULL_NOTES_a
+000b5914 r GIP.2866
+000b5a98 r GI.2865
+000b5b5c r GR.2852
+000b5b9c r GMC.2851
+000b5bfc r COSTAB7
+000b684c r COSTAB3
+000b8504 r COSTAB5
+000b9640 r HARMONIC_RATIO.2984
+000b9650 r WIN
+000b9e50 r NOTCH_FILTER_COEFS
+000bb078 r HS_COEF_T
+000bb12c r LS_COEF_T
+000bb1e4 R LPF_COEF_TABLE
+000bb22c R HPF_COEF_TABLE
+000bb2f8 r GI.3127
+000bb3bc r GR.3124
+000bb3fc r GMC.3123
+000bb424 r GI.3107
+000bb4e8 r GR.3104
+000bb528 r GMC.3103
+000bb550 r INTENSITY_COEF.3056
+000bb628 r INTENSITY_COEF.2863
+000bb710 r WIN.4427
+000bc710 r COMB_SIZE
+000bc750 r gaintbl_r.3779
+000bc798 r gaintbl_l.3778
+000bc7e0 r delaytbl.3766
+000bc870 r outco.4036
+000bc8f0 r crossRc.4027
+000bc900 r crossLc.4026
+000bc910 r diffRc.4019
+000bc938 r diffLc.4018
+000bc9b8 r WIN.3455
+000bd9b8 r LP_A3_1000.3726
+000bd9c0 r LP_A2_1000.3725
+000bd9c8 r LP_B1_1000.3724
+000bd9d0 r NUM_PITCH_LAGS
+000bd9d8 r PITCH_LAG_TABLE_48000
+000bdc68 r PITCH_LAG_TABLE_44100
+000bdedc r PITCH_LAG_TABLE_32000
+000be0f0 r WIN.4424
+000bf0f0 r IMA_ADPCM_INDEX_TABLE_4BITS
+000bf0f8 r IMA_ADPCM_STEP_TABLE
+000bf1ac r g
+000bf26c R nds32_cos_recip_table_q15_1024
+000bf46c R nds32_cos_table_q15_1024
+000bf740 r powersof2to1over16all.2165
+000bf780 r powersof2to1over16bot.2164
+000bf7c0 r table.2150
+000bf840 r powersof2to1over16top.2163
+000bf8e0 r ln2LO
+000bf8f0 r ln2HI
+000bf900 r halF
+000bf950 r npio2_hw
+000bf9d0 r two_over_pi
+000bfaf8 r npio2_hw
+000bfb78 r two_over_pi
+000bfec0 r PIo2
+000bff00 r init_jk
+000bff90 r PIo2
+000bffbc r init_jk
+000c0018 R cst_libm_rredf
+000c0030 r twooverpi.1600
+000c00b8 r ln2LO
+000c00c0 r ln2HI
+000c00c8 r halF
+000c00e0 A __data_lmastart
+000c0838 A EILM_SIZE
+20005000 D UARTS_IOCTL_MAP	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/uarts_interface.c:568
+20005000 D __data_start
+20005000 A _stack
+20005008 D UARTS_SendByte_MAP	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/uarts_interface.c:557
+20005010 D UARTS_Send_MAP	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/uarts_interface.c:550
+20005018 D UARTS_Init_MAP	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/uarts_interface.c:535
+20005020 D usb_mic_sample_rate	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:77
+20005022 D usb_audio_sample_rate	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:76
+20005024 D gDeviceString_SerialNumber	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:57
+20005028 D gDeviceString_Manu	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:56
+2000502c D gDeviceProductString	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:55
+20005030 D DeviceString_LangID	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:47
+20005034 D InterFaceNumTab	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:851
+20005068 D ConfigDescriptorTab	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:834
+2000509c D DeviceDescriptor	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_descriptor.h:16
+200050b0 D uart1TxBuf	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_app.c:339
+200050b4 D DynamicEndAddr	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect_process.c:39
+200050b8 D DynamicStartAddr	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect_process.c:38
+200050bc D AudioLibVer	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:78
+200050c0 D tx_buf	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:25
+200051c0 D gain_unit_aggregate	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:241
+20005200 D eq_param_aggregate	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:238
+2000521c D expander_unit_aggregate	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:236
+20005224 D drc_unit_aggregate	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:235
+20005230 D eq_unit_aggregate	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:233
+2000524c d usb_timer.9507
+20005250 D AudioEffectsProcess	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:128
+20005254 D DmaChannelMap	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:83
+20005270 d State.7794
+20005274 D decoder_buf	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:72
+20005278 d ItemTotal	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:42
+2000527c D HWdeviceList	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:103
+200052a0 D IsDpllFreeRun
+200052a4 D rc_clk_freq
+200052a8 D gSOCInFreq
+200052ac D gPLLWorkFreq
+200052b0 D DMAEintTable
+200052d4 D DMATintTable
+200052f8 D DMADintTable
+2000531c d DMAConfigTable
+2000562c d DMAChannelAllocMap
+20005648 D OtgPortDeviceEnable
+20005649 D OtgPortHostEnable
+2000564c d LdoVoltage
+20005650 d WaitCnt
+20005654 d next
+20005658 D cst_libm_sincosf
+20005674 D cst_libm_expf
+200056a0 D twotokover4bot
+200056b0 D twotokover4top
+200056c0 D twotokover4all
+200056d0 D cst_libm_logf
+200056f0 D logalo
+20005710 D logahi
+20005730 D __fdlib_version
+20005734 D _NDS32_REENT___sglue
+20005740 D _NDS32_REENT__rand_next
+20005748 D stderr
+2000574c D stdout
+20005750 D stdin
+20005758 S ADCLevelChannelTotal	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/adc_levels.c:28
+20005758 S __bss_start
+20005758 S _edata
+20005759 S user_rLen	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3357
+2000575a S FlashPort
+2000575c S gDevicePID	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:195
+2000575e S gDeviceVID	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:194
+20005760 S OtgPortDeviceDetectTime
+20005762 S OtgPortLinkHoldTime
+20005764 S gSysTick_1	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:36
+20005768 S InterfaceNum	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:54
+2000576c S gDeviceString_Index	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:58
+20005770 S hid_buf	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:30
+20005774 S hid_send	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:31
+20005778 S Setup	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:49
+20005780 S ConfigDescriptor	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:53
+20005784 S SliderResistor	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/adc_levels.c:31
+20005788 S pUserData	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3358
+2000578c S user_offset	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3356
+20005790 S StartWriteCmd	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:31
+20005794 S RemindInPcmData	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:162
+20005798 S I2SIN1PcmData	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:159
+2000579c S Recording	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:164
+200057a0 S SPDIFInPcmData	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:160
+200057a4 S I2SIN0PcmData	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:158
+200057a8 S Adc0PcmData	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:156
+200057ac S UsbOutPcmData	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:165
+200057b0 S UsbInPcmData	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:161
+200057b4 S Adc1PcmData	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:157
+200057b8 S Monitoring	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:163
+200057bc S PwrMntDisp	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/power_management.c:32
+200057c0 S remind_sound_get_ct	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:114
+200057c4 S ConstDataAddr	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:43
+200057c8 S ConstDataSize	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:43
+200057cc S ConstDataOffset	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:44
+200057d0 S gEQFilterDefault
+200057d8 S errno
+200057e0 B AdcTempTick	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:38
+200057e4 B DacTempTick	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:37
+200057e8 B usb_audio_data_idx	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:33
+200057ec B put_ct	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:30
+200057f0 B get_ct	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:29
+200057f4 B USB_DeviceAddr_Ok	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:611
+200057f5 B USB_DeviceAddr	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:610
+200057f8 B KeyBoradCmdTab	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:524
+20005804 B pc_upgrade	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:318
+20005808 b ADCLevelsChannel	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/adc_levels.c:30
+20005824 B ADCLevelsValue	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/adc_levels.c:29
+20005840 B ADCLevelsScanCount	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/adc_levels.c:27
+20005842 B read_ptr	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_comm.c:34
+20005844 B write_ptr	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_comm.c:34
+20005848 b r_channel_en.8849
+2000584c b l_channel_en.8848
+20005850 B Audio_mode_buff	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect_process.c:42
+20005854 B communic_buf_w	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:47
+20005858 B effect_list_addr	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:44
+200058c8 B effect_addr	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:43
+200059a4 B effect_list	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:42
+20005a14 B effect_sum	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:41
+20005a18 b ch.7999
+20005a1c b ch.7994
+20005a20 B iso_mute_data_fram	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:200
+20005a24 B error_cnt	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:328
+20005a28 B DecoderTaskState	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:113
+20005a29 B IsRemaindInitOk	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:45
+20005a2c b File_buf	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:41
+20005e2c b mv_mread_callback	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../middleware/audio/src/mvstdio.c:102
+20005e30 b dly.8612
+20005e31 b MicCnt.8980
+20005e32 b MicInit.8979
+20005e34 b MISCTimer.8945
+20005e40 b MISCConut.8947
+20005e41 b MISCInit.8946
+20005e44 b HWDeviceTimer.8939
+20005e50 b HWDeviceConut.8941
+20005e51 b HWDeviceInit.8940
+20005e54 b MuteOffTimer	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:83
+20005e60 b AP80XX_SlaveRxIndex	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_cmd.c:36
+20005e61 b RxQueueTail	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_cmd.c:33
+20005e62 b RxQueueHead	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_cmd.c:32
+20005e64 b RxQueue	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_cmd.c:31
+20005e90 b iPrior.3467
+20005e94 b uiURand.3468
+20005e98 B audio_decoder
+20005e9c b sIsDac1InitOK
+20005e9d b sIsDac0InitOK
+20005e9e B UsbIntEn
+20005ea0 b FifoTemp
+20005ea4 B gSysTick
+20005ea8 B _NDS32_REENT__errno
+20005eac B __malloc_sbrk_start
+20005eb0 B __malloc_free_list
+20005eb4 B _NDS32_REENT___cleanup
+20005eb8 B _NDS32_REENT___sdidinit
+20005ebc b heap_end
+20005ec0 B eq3_filter_buf	/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main/ctrlvars.h:1206
+20005f10 B eq4_filter_buf	/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main/ctrlvars.h:1207
+20005f60 B eq2_filter_buf	/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main/ctrlvars.h:1205
+20005fb0 B eq5_filter_buf	/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main/ctrlvars.h:1208
+20006000 B eq7_filter_buf	/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main/ctrlvars.h:1210
+20006050 B eq1_filter_buf	/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main/ctrlvars.h:1204
+200060a0 B eq6_filter_buf	/cygdrive/E/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/main/ctrlvars.h:1209
+200060f0 B ReSampleBuff	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:67
+200068f0 B usb_fifo	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:82
+20006900 B src_buf	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:810
+20006b80 B AudioResample	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:62
+20008380 B usb_speaker_fifo	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:81
+20009780 B MicResample	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/usb_audio_interface.c:64
+20009984 B UsbAudioSpeaker	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:43
+200099ac B iso_adc_buf	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:52
+20009aac B UsbAudioMic	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:44
+20009ad4 B SpeakerCircularBuf	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:55
+20009ae4 B iso_dac_tmp	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:49
+20009bc0 W _FP_BASE_
+20009bc0 W _SDA_BASE_
+20009ee4 B iso_dac_buf	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_audio.c:48
+2000a2e4 B Request	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:50
+2000a3e4 B UsbTimer	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../driver/driver_api/src/otg/device/otg_device_standard_request.c:612
+2000a3f0 B ADCLevelsScanTimer	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/adc_levels.c:26
+2000a3fc B MsgPool	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../key/key_comm.c:32
+2000a45c B EchoAudioBuf	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect.c:38
+2000a85c B pcm_buf_3	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect_process.c:56
+2000b05c B pcm_buf_1	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect_process.c:54
+2000b85c B pcm_buf_5	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect_process.c:58
+2000c05c B pcm_buf_4	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect_process.c:57
+2000c85c B pcm_buf_2	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/audio_effect_process.c:55
+2000d05c B hid_rx_buf	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:30
+2000d15c B user_write_buff	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3359
+2000d1dc B user_rx_data	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:3355
+2000d1fc B cbuf	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:48
+2000d214 B communic_buf	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:46
+2000d414 B hid_tx_buf	/cygdrive/e/work/A204 TP/KTV7/KTV7_TP_BD-H1865_8224/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/communication.c:31
+2000d514 B gCtrlVars	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/ctrlvars.c:50
+2000e410 B remind_sound_get	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:170
+2000e428 B usb_audio_put	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:178
+2000e440 B usb_audio_get	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/karaoke_dsp.c:175
+2000e458 B sound_clip_mh	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:327
+2000e468 B dumy_file	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../main/sound_remind.c:47
+2000e478 B Music_0x8F_0x91	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:71
+2000e498 B Music_0xA6	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:74
+2000e4a4 B Music_0x81	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:70
+2000e4b4 B Music_0x9F	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:73
+2000e524 B ver_buf	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:4415
+2000e530 B Music_0x95_0x9C	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:72
+2000e5c0 B eff_addr	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/misc.c:62
+2000e5f8 B AP80XX_gSlaveCmd	/cygdrive/e/work/A000MJ/8224SDK/MV26_Karaoke_DSP_SDK_V2.3.6/Karaoke_DSP_SDK/Debug/../user/slave_uart_cmd.c:35
+2000e61c B FpUsbIntProcess
+2000e634 B SpiFlashInfo
+2000e648 B _NDS32_REENT_(short, float)
+2000e780 B _end

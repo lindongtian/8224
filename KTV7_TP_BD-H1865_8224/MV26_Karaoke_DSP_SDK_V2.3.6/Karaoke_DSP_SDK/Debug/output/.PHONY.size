@@ -1,0 +1,2 @@
+   text (code + rodata)	   data	    bss	    dec	    hex	filename
+ 787086 (387750 + 399336)	   1912	  41016	 830014	  caa3e	Karaoke_DSP_SDK.adx

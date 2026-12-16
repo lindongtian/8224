@@ -1,0 +1,19 @@
+﻿script 是各种提示音生成工具
+
+目前仅支持MP3文件，文件名必须为英文名小写，最大是8个字符如 xxxxxxxx.mp3。
+
+所提供的MP3文件，注意采样率要和SDK的设置一置，否则声会变调.
+
+所有的MP3文件复制到目录：tools\script\ALI
+
+点击批处理文件：gener_remind_bin.bat  会生成两个文件，当前目录保存一份，还有以下动作：
+
+1  提示音的头文件 ：sound_remind_item.h  此文件会自动复制到目录： Karaoke_DSP_SDK\main,会直接替换原有的
+   播放时调用宏定义的文件名
+
+2. 生成一个提示音的BIN文件：Karaoke_DSP_Remind.bin 
+   此文件会自动复制到目录： Karaoke_DSP_SDK\Debug\output
+   在调试时将提示音文件烧入FLASH中去，就像烧通用SDK BIN文件一样选择BIN文件时注意选择:Karaoke_DSP_Remind.bin 
+   要注意的是烧录地址，地址为在user_config.h  中的宏定义的值：CFG_REMINDSOUND_ADDR
+
+3. 烧录完成后，第二次烧录正常的SDK BIN文件时注意选择的BIN，和烧录地址设置为0x0
